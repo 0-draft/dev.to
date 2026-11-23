@@ -2,11 +2,11 @@
 
 # Article index
 
-153 article(s) in this repository, 143 published to [dev.to/kanywst](https://dev.to/kanywst), across 26 series.
+154 article(s) in this repository, 144 published to [dev.to/kanywst](https://dev.to/kanywst), across 26 series.
 
 ## Series
 
-### ShowDev (45)
+### ShowDev (46)
 
 | Article | Tags | Published | Engagement | Source |
 | --- | --- | --- | --- | --- |
@@ -27,6 +27,7 @@
 | [goi: Japanese Words People Know but Rarely Say, Each With Its Sources](https://dev.to/kanywst/goi-japanese-words-people-know-but-rarely-say-each-with-its-sources-10on) | `showdev`, `japanese`, `astro`, `webdev` | 2026-11-14 | 0👍 | [src](./articles/goi.md) |
 | [GitHub Profile: A "Guest Book" Anyone Can Sign](https://dev.to/kanywst/github-profile-a-guest-book-anyone-can-sign-2) | `showdev`, `github`, `python`, `automation` | 2026-03-23 | 1👍 · 1💬 | [src](./articles/guestbook-github-profile.md) |
 | [Hacker Heuristics: Mental Shortcuts for Surviving a World Without 'Correct' Answers](https://dev.to/kanywst/hacker-heuristics-mental-shortcuts-for-surviving-a-world-without-correct-answers-4725) | `engineering`, `design`, `architecture`, `showdev` | 2026-02-15 | 1👍 | [src](./articles/heuristics.md) |
+| [One Chat Message, Followed From Send to Read](https://dev.to/kanywst/one-chat-message-followed-from-send-to-read-18kg) | `showdev`, `webdev`, `architecture`, `security` | 2026-11-21 | 1👍 | [src](./articles/how-chat-apps-work.md) |
 | [howbad: What a Prompt-Injected Coding Agent Could Do With the Credentials on Your Machine](https://dev.to/kanywst/howbad-what-a-prompt-injected-coding-agent-could-do-with-the-credentials-on-your-machine-49pd) | `showdev`, `security`, `ai`, `go` | 2026-11-14 | 0👍 | [src](./articles/howbad.md) |
 | [I Just Wanted a Login Form: The "Swamp" of Complexity in the Modern Auth Ecosystem](https://dev.to/kanywst/i-just-wanted-a-login-form-the-swamp-of-complexity-in-the-modern-auth-ecosystem-23pm) | `showdev`, `authentication`, `authorization`, `security` | 2026-03-01 | 3👍 · 1💬 | [src](./articles/i-just-wanted-a-login-form.md) |
 | [I Log Every Movie I Watch as a Markdown File, Filed Through GitHub Issues](https://dev.to/kanywst/i-log-every-movie-i-watch-as-a-markdown-file-filed-through-github-issues-2o54) | `showdev`, `react`, `githubactions`, `movies` | 2026-11-14 | 0👍 | [src](./articles/i-watched-movies.md) |
@@ -36,7 +37,7 @@
 | [IssueHub: Helping Beginners Find Their First OSS Contribution Opportunities](https://dev.to/kanywst/issuehub-helping-beginners-find-their-first-oss-contribution-opportunities-2g7k) | `showdev`, `oss`, `nextjs`, `typescript` | 2026-01-18 | 2👍 | [src](./articles/issuehub.md) |
 | [Secret Scanners Look for Credentials. I Wanted One That Looks for Me.](https://dev.to/kanywst/secret-scanners-look-for-credentials-i-wanted-one-that-looks-for-me-5adj) | `showdev`, `git`, `privacy`, `security` | 2026-11-04 | 0👍 | [src](./articles/kwangmyong.md) |
 | [I Already Had a VHS Tape for Every README GIF. matinee Turns It Into a Narrated Video.](https://dev.to/kanywst/i-already-had-a-vhs-tape-for-every-readme-gif-matinee-turns-it-into-a-narrated-video-2k06) | `showdev`, `cli`, `terminal`, `video` | 2026-11-14 | 1👍 · 1💬 | [src](./articles/matinee.md) |
-| [mcp-opa-authz: Authorization Answers for Coding Agents, from the Policy Instead of a Guess](https://dev.to/kanywst/mcp-opa-authz-authorization-answers-for-coding-agents-from-the-policy-instead-of-a-guess-318l) | `showdev`, `mcp`, `opa`, `authorization` | 2026-11-14 | 0👍 · 1💬 | [src](./articles/mcp-opa-authz.md) |
+| [mcp-opa-authz: Authorization Answers for Coding Agents, from the Policy Instead of a Guess](https://dev.to/kanywst/mcp-opa-authz-authorization-answers-for-coding-agents-from-the-policy-instead-of-a-guess-318l) | `showdev`, `mcp`, `opa`, `authorization` | 2026-11-14 | 1👍 · 1💬 | [src](./articles/mcp-opa-authz.md) |
 | [I Put Up a php2shell Page Before PHP's Fix Landed. There Is No Exploit on It.](https://dev.to/kanywst/i-put-up-a-php2shell-page-before-phps-fix-landed-there-is-no-exploit-on-it-11bn) | `showdev`, `php`, `security`, `webdev` | 2026-11-14 | 0👍 | [src](./articles/php2shell-anatomy.md) |
 | [prpr, a Terminal List of Every Open GitHub Pull Request I Can See](https://dev.to/kanywst/prpr-a-terminal-list-of-every-open-github-pull-request-i-can-see-3a2g) | `showdev`, `github`, `go`, `tui` | 2026-11-14 | 0👍 | [src](./articles/prpr.md) |
 | [Rapg: TUI-based Secret Manager](https://dev.to/kanywst/rapg-tui-based-secret-manager-4d7p) | `showdev`, `cli`, `go`, `security` | 2026-01-20 | 2👍 | [src](./articles/rapg-secure-tui-secret-manager.md) |
@@ -44,7 +45,7 @@
 | [Let's Play Shogi: I Turned My GitHub Profile README Into a Playable Board](https://dev.to/kanywst/lets-play-shogi-i-turned-my-github-profile-readme-into-a-playable-board-333c) | `showdev`, `github`, `python`, `automation` | 2026-08-13 | 0👍 | [src](./articles/shogi-on-github-profile.md) |
 | [Stardust: The dashboard that transforms GitHub trends from "search" to "monitoring"](https://dev.to/kanywst/stardust-the-dashboard-that-transforms-github-trends-from-search-to-monitoring-5732) | `showdev`, `react`, `typescript`, `github` | 2026-02-01 | 1👍 | [src](./articles/stardust-deep-dive.md) |
 | [The Birth of Websites: A Visual Journey through IT History](https://dev.to/kanywst/the-birth-of-websites-a-visual-journey-through-it-history-444f) | `showdev`, `vue`, `webdev`, `history` | 2026-01-09 | 0👍 | [src](./articles/the-birth-of-websites.md) |
-| [trust-me-bro: Reading an Agent Skill Before It Reads Your .env](https://dev.to/kanywst/trust-me-bro-reading-an-agent-skill-before-it-reads-your-env-329d) | `showdev`, `security`, `ai`, `mcp` | 2026-11-14 | 0👍 | [src](./articles/trust-me-bro.md) |
+| [trust-me-bro: Reading an Agent Skill Before It Reads Your .env](https://dev.to/kanywst/trust-me-bro-reading-an-agent-skill-before-it-reads-your-env-329d) | `showdev`, `security`, `ai`, `mcp` | 2026-11-14 | 0👍 · 1💬 | [src](./articles/trust-me-bro.md) |
 | [Velo: A Cross-Platform Network Speed Monitor Built with Go & Wails](https://dev.to/kanywst/velo-a-cross-platform-network-speed-monitor-built-with-go-wails-3g3p) | `showdev`, `wails`, `golang`, `vue` | 2026-01-10 | 0👍 | [src](./articles/velo.md) |
 | [Ransomware in Japan: 61 of 92 Known Entry Points in 2025 Were VPN Appliances](https://dev.to/kanywst/ransomware-in-japan-61-of-92-known-entry-points-in-2025-were-vpn-appliances-49gn) | `showdev`, `security`, `ransomware`, `vpn` | 2026-10-27 | 0👍 | [src](./articles/vpn-is-the-door.md) |
 | [whosent: A TUI That Shows Who Sent the Agent](https://dev.to/kanywst/whosent-a-tui-that-shows-who-sent-the-agent-1899) | `showdev`, `go`, `security`, `oauth` | 2026-11-14 | 0👍 | [src](./articles/whosent.md) |
