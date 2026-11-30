@@ -139,7 +139,7 @@
 | Article | Tags | Published | Engagement | Source |
 | --- | --- | --- | --- | --- |
 | [JWT (Access Token) vs X.509 Deep Dive: How to Choose What You Present as a Credential](https://dev.to/kanywst/jwt-access-token-vs-x509-deep-dive-how-to-choose-what-you-present-as-a-credential-34ij) | `security`, `authentication`, `jwt`, `tls` | 2026-06-15 | 0👍 | [src](./articles/jwt-vs-x509-credential.md) |
-| [SPIFFE Compliance Deep Dive](https://dev.to/kanywst/spiffe-compliance-deep-dive-5e29) | `spiffe`, `identity`, `security`, `workloadidentity` | 2026-05-31 | 0👍 | [src](./articles/spiffe-compliance-deep-dive.md) |
+| [SPIFFE Compliance Deep Dive](https://dev.to/kanywst/spiffe-compliance-deep-dive-5e29) | `spiffe`, `identity`, `security`, `workloadidentity` | 2026-05-31 | 1👍 | [src](./articles/spiffe-compliance-deep-dive.md) |
 | [SPIFFE/SPIRE Deep Dive](https://dev.to/kanywst/spiffespire-deep-dive-a5p) | `spiffe`, `spire`, `security`, `kubernetes` | 2026-02-14 | 2👍 | [src](./articles/spiffe-spire-deep-dive.md) |
 | [WIMSE (Workload Identity in Multi System Environments) Deep Dive: Standardizing Identity Authentication for Microservices](https://dev.to/kanywst/wimse-workload-identity-in-multi-system-environments-deep-dive-standardizing-identity-5a12) | `security`, `microservices`, `oauth`, `identity` | 2026-03-24 | 3👍 | [src](./articles/wimse-deep-dive.md) |
 | [WIMSE HTTP Signatures Deep Dive: Proof of Possession That Survives the Load Balancer](https://dev.to/kanywst/wimse-http-signatures-deep-dive-proof-of-possession-that-survives-the-load-balancer-1176) | `security`, `identity`, `microservices`, `cryptography` | 2026-11-14 | 0👍 | [src](./articles/wimse-http-signature-deep-dive.md) |
