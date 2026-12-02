@@ -29,7 +29,7 @@ There's an [authzen-proxy](https://github.com/open-policy-agent/contrib/tree/mai
 
 So I built a plugin that runs the AuthZEN API directly inside the OPA process using OPA's plugin mechanism.
 
-**Repo**: [github.com/kanywst/opa-authzen-plugin](https://github.com/kanywst/opa-authzen-plugin)
+**Repo**: [github.com/dyokto/opa-authzen-plugin](https://github.com/dyokto/opa-authzen-plugin)
 
 ---
 
@@ -203,7 +203,7 @@ OPTIONAL endpoints (`access_evaluations_endpoint`, `search_*`) aren't returned s
 ### Build and Run
 
 ```bash
-git clone https://github.com/kanywst/opa-authzen-plugin.git
+git clone https://github.com/dyokto/opa-authzen-plugin.git
 cd opa-authzen-plugin
 make build
 ./opa-authzen-plugin run --server \
@@ -280,7 +280,7 @@ Depending on how the OPA community responds, this could move to contrib or be in
 
 ## Links
 
-- **Repo**: [github.com/kanywst/opa-authzen-plugin](https://github.com/kanywst/opa-authzen-plugin)
+- **Repo**: [github.com/dyokto/opa-authzen-plugin](https://github.com/dyokto/opa-authzen-plugin)
 - **OPA Issue**: [open-policy-agent/opa#8449](https://github.com/open-policy-agent/opa/issues/8449)
 - **AuthZEN Spec**: [openid.net/specs/authorization-api-1_0.html](https://openid.net/specs/authorization-api-1_0.html)
 - **Previous Article (AuthZEN Deep Dive)**: [dev.to/kanywst/authzen-authorization-api-10-deep-dive](https://dev.to/kanywst/authzen-authorization-api-10-deep-dive-the-standard-api-that-separates-authorization-decisions-1m2a)

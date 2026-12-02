@@ -16,8 +16,8 @@ Paste a Rego policy into a chat, ask whether bob may delete `doc-1`, and the mod
 
 I wanted the agent to stop reading policies and start running them. mcp-opa-authz is an MCP server with five tools: one evaluates Rego in-process with OPA, four talk to an [OpenID AuthZEN 1.0](https://dev.to/kanywst/authzen-authorization-api-10-deep-dive-the-standard-api-that-separates-authorization-decisions-1m2a) PDP.
 
-- Source: <https://github.com/kanywst/mcp-opa-authz>
-- Install: `brew install kanywst/tap/mcp-opa-authz` or `go install github.com/kanywst/mcp-opa-authz@latest`, then `claude mcp add opa-authz -- mcp-opa-authz`
+- Source: <https://github.com/dyokto/mcp-opa-authz>
+- Install: `brew install kanywst/tap/mcp-opa-authz` or `go install github.com/kanywst/mcp-opa-authz@v0.7.0`, then `claude mcp add opa-authz -- mcp-opa-authz`
 
 | Tool | Answers |
 | --- | --- |
@@ -154,6 +154,6 @@ Time, JWT, UUID and random built-ins stay, since real policies use them. On the 
 ✓ smoke: all checks passed
 ```
 
-Every output above came from a binary built from `main` with OPA v1.22.2 compiled in. Releases ship a cosign-signed checksum file and a CycloneDX SBOM per archive, and there is a container at `ghcr.io/kanywst/mcp-opa-authz`.
+Every output above came from a binary built from `main` with OPA v1.22.2 compiled in. Releases ship a cosign-signed checksum file and a CycloneDX SBOM per archive, and there is a container at `ghcr.io/dyokto/mcp-opa-authz`.
 
 The AuthZEN working group's COAZ profile covers the other half: a gateway authorizing `tools/call` itself. This server is for the agent that needs to ask. If you run it against a PDP I haven't tried, an issue saying what broke is the most useful thing you can send.

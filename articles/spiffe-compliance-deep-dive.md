@@ -447,13 +447,13 @@ The "what compliance means" I described here tracks the `main` branch as of May 
 
 ## 10. Running the Checklist: `scc`
 
-Walking sections 3 to 7 by hand gets old after the second time someone hands you an SVID and asks "is this compliant?". I packaged the static slice of the checklist as a single-binary CLI: [`scc`](https://github.com/0-draft/spiffe-compliance-checker) (spiffe-compliance-checker).
+Walking sections 3 to 7 by hand gets old after the second time someone hands you an SVID and asks "is this compliant?". I packaged the static slice of the checklist as a single-binary CLI: [`scc`](https://github.com/dyokto/spiffe-compliance-checker) (spiffe-compliance-checker).
 
 Each subcommand reads one artifact and emits one line per MUST / SHOULD clause, with the spec file and section cited inline. Exit code is `1` on any MUST failure, `0` otherwise. SHOULD violations surface as `WARN` and do not change the exit code.
 
 ```bash
 brew install kanywst/tap/spiffe-compliance-checker
-# or: go install github.com/0-draft/spiffe-compliance-checker/cmd/scc@latest
+# or: go install github.com/kanywst/spiffe-compliance-checker/cmd/scc@v0.8.0
 
 scc id        'spiffe://example.com/payments/web-fe'
 scc x509-svid leaf.pem
@@ -467,7 +467,7 @@ A failing run reads as a spec walkthrough rather than an opaque error:
 
 What it covers right now: SPIFFE ID syntax, X.509-SVID structural rules (URI SAN, Basic Constraints, Key Usage criticality, EKU), JWT-SVID claims, Trust Bundle JWKS shape including base64 + DER validation of `x5c`. What it does not: live Workload API behaviour, federation endpoint trust, signature verification against a specific bundle. Those need a running Agent and are out of scope for a static checker.
 
-Source, issues, releases: <https://github.com/0-draft/spiffe-compliance-checker>.
+Source, issues, releases: <https://github.com/dyokto/spiffe-compliance-checker>.
 
 ---
 
