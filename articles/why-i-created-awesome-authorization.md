@@ -127,7 +127,7 @@ Why does this matter? It decouples your engine choice from your application code
 
 I built a plugin that makes OPA natively speak AuthZEN.
 
-**[opa-authzen-plugin](https://github.com/kanywst/opa-authzen-plugin)**
+**[opa-authzen-plugin](https://github.com/dyokto/opa-authzen-plugin)**
 
 OPA is a generic policy engine with its own REST API. Its paths, request structures, and response structures are entirely different from AuthZEN's. There was an `authzen-proxy` built in Node.js sitting in the contrib repo, but running a separate proxy process alongside OPA felt less than ideal for production.
 

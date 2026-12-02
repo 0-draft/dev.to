@@ -17,8 +17,8 @@ A request shows up from `research-agent`. The token says Alice. Between Alice an
 
 I wrote [y509](https://dev.to/kanywst/y509-a-terminal-user-interface-tui-tool-for-viewing-and-analyzing-x509-certificate-chains-5fn6) for X.509 chains. whosent is the same idea for delegation chains.
 
-- Source: <https://github.com/kanywst/whosent>
-- Install: `brew install --cask kanywst/tap/whosent` or `go install github.com/kanywst/whosent/cmd/whosent@latest`
+- Source: <https://github.com/dyokto/whosent>
+- Install: `brew install --cask kanywst/tap/whosent` or `go install github.com/kanywst/whosent/cmd/whosent@v0.6.1`
 
 ![whosent walking a JWT bundle that breaks at the last exchange, asking whether the last token may write files, then scrubbing the clock on a Biscuit token](./assets/whosent/demo.gif?v=9919135f)
 
@@ -138,4 +138,4 @@ In the TUI, `t` opens a timeline of every link and `←` `→` move the clock, s
 
 whosent started as a viewer for [mandatum](https://dev.to/kanywst/mandatum-making-an-ai-agents-authority-a-chain-you-can-verify-1hoa), my own delegation format. Two days in, I dropped that format and kept the four that agents actually carry. mandatum is archived now. The viewer turned out to be the useful part.
 
-Source and issues: <https://github.com/kanywst/whosent>
+Source and issues: <https://github.com/dyokto/whosent>

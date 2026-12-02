@@ -17,7 +17,7 @@ The first thing I noticed in draft-ietf-wimse-http-signature is a component it l
 
 That is on purpose, and it explains most of the design. The draft exists for calls that go through TLS-terminating proxies and load balancers, and those boxes rewrite the authority all the time. If `@authority` were signed, every such hop would break verification. So the recipient goes into a signature parameter, `wimse-aud`, which no proxy touches.
 
-I signed and verified requests with [wimsey](https://github.com/kanywst/wimsey), my Rust implementation of the WIMSE drafts, which is listed in the draft's Implementation Status section. If you need the WIMSE background first (WIT, WPT, trust domains), I covered it in [the WIMSE deep dive](https://dev.to/kanywst/wimse-workload-identity-in-multi-system-environments-deep-dive-standardizing-identity-5a12). My full notes on this draft, including the -07 to -08 diff, are on [identity-deep-dive](https://0-draft.github.io/identity-deep-dive/ietf-wimse/deep-dives/draft-ietf-wimse-http-signature/).
+I signed and verified requests with [wimsey](https://github.com/dyokto/wimsey), my Rust implementation of the WIMSE drafts, which is listed in the draft's Implementation Status section. If you need the WIMSE background first (WIT, WPT, trust domains), I covered it in [the WIMSE deep dive](https://dev.to/kanywst/wimse-workload-identity-in-multi-system-environments-deep-dive-standardizing-identity-5a12). My full notes on this draft, including the -07 to -08 diff, are on [identity-deep-dive](https://0-draft.github.io/identity-deep-dive/ietf-wimse/deep-dives/draft-ietf-wimse-http-signature/).
 
 ## Where the draft stands
 

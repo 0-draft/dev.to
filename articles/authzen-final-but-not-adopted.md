@@ -297,7 +297,7 @@ OPA も MCP も、同じ形で断った。「それは外側でできる。コ�
 
 ### 4. 断られたら外に作ればいい
 
-このあと、[opa-authzen-plugin](https://github.com/kanywst/opa-authzen-plugin) を作った。opa-envoy-plugin と同じパターンで、OPA に AuthZEN の Access Evaluation API を足すプラグインだ。あわせて [opa-authzen-interop](https://github.com/kanywst/opa-authzen-interop) で interop シナリオを回して検証した。
+このあと、[opa-authzen-plugin](https://github.com/dyokto/opa-authzen-plugin) を作った。opa-envoy-plugin と同じパターンで、OPA に AuthZEN の Access Evaluation API を足すプラグインだ。あわせて [opa-authzen-interop](https://github.com/kanywst/opa-authzen-interop) で interop シナリオを回して検証した。
 
 これは負け惜しみではなくて、srenatus が提示した着地点そのものだった。
 
