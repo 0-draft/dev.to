@@ -265,7 +265,7 @@ docker create --name zopa ghcr.io/kanywst/zopa:v0.8.0 /zopa.wasm && \
   docker cp zopa:/zopa.wasm . && docker rm zopa
 ```
 
-> **Update (2026-12-03):** the v0.2.0 image this post used is no longer pullable, and the repository has since moved to `dyokto/zopa`. Releases up to v0.8.0 were published to `ghcr.io/kanywst/zopa`, so the command above uses v0.8.0 (multi-arch, `/zopa.wasm` at the root, no default command, hence the placeholder argument to `docker create`). The size and latency numbers in this post were measured on v0.2.0.
+> **Update (2026-12-03):** the v0.2.0 image this post used is no longer pullable, and the repository has since moved to `dyokto/zopa`. Releases up to v0.8.0 were published to `ghcr.io/kanywst/zopa`, so the command above uses v0.8.0 (multi-arch, keyless-signed by the zopa release workflow, `/zopa.wasm` at the root, no default command, hence the placeholder argument to `docker create`). The size and latency numbers in this post were measured on v0.2.0.
 
 The intended use is staging `/zopa.wasm` from an initContainer into the Envoy sidecar pod.
 
@@ -313,5 +313,5 @@ Feedback I'd love:
 - Repo: <https://github.com/dyokto/zopa>
 - Issues: <https://github.com/dyokto/zopa/issues>
 - v0.2.0 release: <https://github.com/dyokto/zopa/releases/tag/v0.2.0>
-- OCI image: `ghcr.io/kanywst/zopa:v0.8.0`
+- OCI image (current pullable tag, not the v0.2.0 build described above): `ghcr.io/kanywst/zopa:v0.8.0`
 - proxy-wasm spec: <https://github.com/proxy-wasm/spec>
