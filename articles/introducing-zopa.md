@@ -261,8 +261,8 @@ A complete end-to-end sample lives in [`examples/envoy/`](https://github.com/dyo
 There's also a distroless OCI image. Multi-arch (amd64 / arm64) and cosign keyless-signed.
 
 ```bash
-docker pull ghcr.io/0-draft/zopa:v0.2.0
-docker run --rm --entrypoint=ls ghcr.io/0-draft/zopa:v0.2.0 -lh /zopa.wasm
+docker create --name zopa ghcr.io/kanywst/zopa:v0.8.0 && \
+  docker cp zopa:/zopa.wasm . && docker rm zopa
 ```
 
 The intended use is staging `/zopa.wasm` from an initContainer into the Envoy sidecar pod.
@@ -311,5 +311,5 @@ Feedback I'd love:
 - Repo: <https://github.com/dyokto/zopa>
 - Issues: <https://github.com/dyokto/zopa/issues>
 - v0.2.0 release: <https://github.com/dyokto/zopa/releases/tag/v0.2.0>
-- OCI image: `ghcr.io/0-draft/zopa:v0.2.0`
+- OCI image: `ghcr.io/kanywst/zopa:v0.8.0`
 - proxy-wasm spec: <https://github.com/proxy-wasm/spec>
