@@ -261,9 +261,11 @@ A complete end-to-end sample lives in [`examples/envoy/`](https://github.com/dyo
 There's also a distroless OCI image. Multi-arch (amd64 / arm64) and cosign keyless-signed.
 
 ```bash
-docker create --name zopa ghcr.io/kanywst/zopa:v0.8.0 && \
+docker create --name zopa ghcr.io/kanywst/zopa:v0.8.0 /zopa.wasm && \
   docker cp zopa:/zopa.wasm . && docker rm zopa
 ```
+
+The v0.2.0 image this post was written against was published under a namespace that no longer serves pulls, so the command uses v0.8.0, the newest image that does. The image has no shell and no default command; the trailing `/zopa.wasm` is only there because `docker create` requires one.
 
 The intended use is staging `/zopa.wasm` from an initContainer into the Envoy sidecar pod.
 
