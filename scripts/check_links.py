@@ -107,6 +107,25 @@ def is_internal(url):
     return "dev.to/kanywst/" in url or f"raw.githubusercontent.com/{REPO}/" in url
 
 
+LOCAL_ASSET_RE = re.compile(
+    rf"^https://raw\.githubusercontent\.com/{re.escape(REPO)}/(?:refs/heads/)?main/([^?#]+)"
+)
+
+
+def local_asset(url):
+    """Path in this checkout that a raw URL on main will serve, or None.
+
+    A new article's cover is pushed with the article, so in its pull request
+    the raw URL on main is still 404. The file in the checkout is what main
+    will serve once the change lands.
+    """
+    match = LOCAL_ASSET_RE.match(url)
+    if not match:
+        return None
+    path = match.group(1)
+    return path if os.path.isfile(path) else None
+
+
 def probe(url):
     """Return (status, note), re-checking a 404 before believing it.
 
@@ -192,7 +211,8 @@ def main():
         return 0
 
     urls = sorted(links)
-    probed = probe_all(urls)
+    probed = {url: (200, "in this checkout") for url in urls if local_asset(url)}
+    probed.update(probe_all([url for url in urls if url not in probed]))
 
     broken = []
     unreachable = []
