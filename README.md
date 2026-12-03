@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img alt="dev.to" src="https://d2fltix0v2e0sb.cloudfront.net/dev-badge.svg" width="96">
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/0-draft/.github/main/images/marks/dev.to-dark.png"><img alt="" src="https://raw.githubusercontent.com/0-draft/.github/main/images/marks/dev.to-light.png" width="96"></picture>
 
 # dev.to articles
 
