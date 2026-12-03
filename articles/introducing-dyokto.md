@@ -82,7 +82,8 @@ The [homepage](https://dyokto.github.io) lets you send him a request and see whi
 
 The projects were written separately. The next piece is one `docker compose up` where omega issues the workload identity, visado checks it and the delegation chain at Envoy, omega's AuthZEN PDP decides, and zopa enforces a finer rule inside the proxy, with a request that gets a 401, one that gets a 403 and one that gets through.
 
-It is one maintainer for now. If you run any of these, or you are looking at AuthZEN, WIMSE or SPIFFE for your own system, try one and open an issue where it breaks. Contributions follow the [org CONTRIBUTING](https://github.com/dyokto/.github/blob/main/CONTRIBUTING.md) (DCO sign-off, one change per PR).
+It is one maintainer for now. If you run any of these, or you are looking at AuthZEN, WIMSE or SPIFFE for your own system, try one and open an issue where it breaks. If you want to write code, the issues labelled [`good first issue`](https://github.com/search?q=org%3Adyokto+label%3A%22good+first+issue%22+state%3Aopen&type=issues) are small and say what done looks like. Questions go to [Discussions](https://github.com/dyokto/.github/discussions).
 
 - Org: <https://github.com/dyokto>
 - Homepage: <https://dyokto.github.io>
+- How to contribute: [CONTRIBUTING.md](https://github.com/dyokto/.github/blob/main/CONTRIBUTING.md)
