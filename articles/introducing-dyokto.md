@@ -22,7 +22,7 @@ Dyokto takes software that sits at a boundary and decides what crosses it: workl
 | Project | What it does | Status |
 | --- | --- | --- |
 | [visado](https://github.com/dyokto/visado) | Checks every request behind Envoy: workload credential, delegation chain, policy decision. Rust. | v0.4, pre-alpha |
-| [zopa](https://github.com/dyokto/zopa) | A ~75 KB policy engine that runs inside the proxy as WebAssembly. Zig. | v0.8, alpha |
+| [zopa](https://github.com/dyokto/zopa) | A policy engine that runs inside the proxy as WebAssembly (75 KiB as of v0.8.0, up from 60 KB at launch). Zig. | v0.8, alpha |
 | [opa-authzen-plugin](https://github.com/dyokto/opa-authzen-plugin) | OPA answering the OpenID AuthZEN Authorization API. | v0.12 |
 | [omega](https://github.com/dyokto/omega) | SPIFFE workload identity and an AuthZEN PDP in one binary. | v0.15 |
 | [wimsey](https://github.com/dyokto/wimsey) | Reference implementation of the IETF WIMSE drafts. Rust. | v0.10 |
@@ -33,7 +33,7 @@ Dyokto takes software that sits at a boundary and decides what crosses it: workl
 
 The rule for what lives where is written down as [RFD 0002](https://github.com/dyokto/.github/blob/main/rfd/0002-where-repositories-live.md). The short version: Dyokto takes software a stranger would put in front of their own system, not writing about software. Explainer sites stay in [0-draft](https://github.com/0-draft). Security tools that are not about auth (a leak finder, a pre-install audit) stay personal. To get in, a repository needs Apache-2.0, a passing CI, at least one signed release and a Scorecard run. One project, mcp-opa-authz, was relicensed from MIT before it moved.
 
-One project did not move: mandatum, an archived delegation format. Nobody else produced it, and the AuthZEN working group has since gone the way of carrying delegation in the OAuth token, which visado already verifies. [RFD 0001](https://github.com/dyokto/.github/blob/main/rfd/0001-scope.md) has the reasoning.
+One project did not move: mandatum, an archived delegation format. No other implementation issued it, and the AuthZEN working group [decided](https://github.com/openid/authzen/issues/612) not to carry the acting agent in the request context, because the validated OAuth token already does. visado verifies delegation that way. [RFD 0001](https://github.com/dyokto/.github/blob/main/rfd/0001-scope.md) has the reasoning.
 
 ## What the transfer broke
 
