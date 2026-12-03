@@ -1,6 +1,6 @@
 ---
 title: 'Introducing Dyokto: nine authorization projects in one org, and what the move broke'
-published: false
+published: true
 description: 'I moved nine authentication and authorization projects from my personal account into a new GitHub org. The redirect covers less than you would think.'
 tags:
   - opensource
