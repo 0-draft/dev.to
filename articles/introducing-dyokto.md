@@ -1,14 +1,16 @@
 ---
 title: 'Introducing Dyokto: nine authorization projects in one org, and what the move broke'
 published: true
-description: 'I moved nine authentication and authorization projects from my personal account into a new GitHub org. The redirect covers less than you would think.'
+description: I moved nine authentication and authorization projects from my personal account into a new GitHub org. The redirect covers less than you would think.
 tags:
   - opensource
   - security
   - authorization
   - github
 series: ShowDev
-cover_image: 'https://raw.githubusercontent.com/0-draft/dev.to/refs/heads/main/articles/assets/introducing-dyokto/cover.png'
+cover_image: 'https://raw.githubusercontent.com/0-draft/dev.to/refs/heads/main/articles/assets/introducing-dyokto/cover.png?v=237e6ce0'
+id: 5175412
+date: '2026-12-03T11:37:39Z'
 ---
 
 Since 2025 everything I wrote about authentication and authorization went under my personal account, next to my dotfiles and a movie watchlist. If you landed on [y509](https://github.com/dyokto/y509) from awesome-go, nothing told you that the same person also maintained an AuthZEN plugin for OPA, a WIMSE reference implementation and a proxy-wasm policy engine, or which of those were meant to be deployed and which were experiments.
@@ -73,7 +75,7 @@ He has a face for the answers:
 
 | | | | | | |
 | --- | --- | --- | --- | --- | --- |
-| ![says who?](./assets/introducing-dyokto/says-who.png) | ![401](./assets/introducing-dyokto/who-are-you.png) | ![403](./assets/introducing-dyokto/denied.png) | ![fine](./assets/introducing-dyokto/allowed.png) | ![expired](./assets/introducing-dyokto/expired.png) | ![forged](./assets/introducing-dyokto/forged.png) |
+| ![says who?](./assets/introducing-dyokto/says-who.png?v=75a9c16b) | ![401](./assets/introducing-dyokto/who-are-you.png?v=65c2ff67) | ![403](./assets/introducing-dyokto/denied.png?v=f5532874) | ![fine](./assets/introducing-dyokto/allowed.png?v=74e2454c) | ![expired](./assets/introducing-dyokto/expired.png?v=58303bdd) | ![forged](./assets/introducing-dyokto/forged.png?v=0938a639) |
 | says who? | 401 | 403 | fine. | expired | forged |
 
 The [homepage](https://dyokto.github.io) lets you send him a request and see which face you get.
