@@ -75,7 +75,7 @@ He has a face for the answers:
 
 | | | | | | |
 | --- | --- | --- | --- | --- | --- |
-| ![says who?](./assets/introducing-dyokto/says-who.png?v=75a9c16b) | ![401](./assets/introducing-dyokto/who-are-you.png?v=65c2ff67) | ![403](./assets/introducing-dyokto/denied.png?v=f5532874) | ![fine](./assets/introducing-dyokto/allowed.png?v=74e2454c) | ![expired](./assets/introducing-dyokto/expired.png?v=58303bdd) | ![forged](./assets/introducing-dyokto/forged.png?v=0938a639) |
+| ![says who?](https://raw.githubusercontent.com/0-draft/dev.to/refs/heads/main/articles/assets/introducing-dyokto/says-who.png?v=75a9c16b) | ![401](https://raw.githubusercontent.com/0-draft/dev.to/refs/heads/main/articles/assets/introducing-dyokto/who-are-you.png?v=65c2ff67) | ![403](https://raw.githubusercontent.com/0-draft/dev.to/refs/heads/main/articles/assets/introducing-dyokto/denied.png?v=f5532874) | ![fine](https://raw.githubusercontent.com/0-draft/dev.to/refs/heads/main/articles/assets/introducing-dyokto/allowed.png?v=74e2454c) | ![expired](https://raw.githubusercontent.com/0-draft/dev.to/refs/heads/main/articles/assets/introducing-dyokto/expired.png?v=58303bdd) | ![forged](https://raw.githubusercontent.com/0-draft/dev.to/refs/heads/main/articles/assets/introducing-dyokto/forged.png?v=0938a639) |
 | says who? | 401 | 403 | fine. | expired | forged |
 
 The [homepage](https://dyokto.github.io) lets you send him a request and see which face you get.
