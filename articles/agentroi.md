@@ -1,6 +1,6 @@
 ---
 title: 'agentroi: are your AI coding subscriptions paying off?'
-published: false
+published: true
 description: 'A Go CLI that reads the logs your coding agents already keep, prices them at API rates, and divides by what you pay each month.'
 tags:
   - showdev
