@@ -10,6 +10,7 @@ tags:
 series: ShowDev
 cover_image: 'https://raw.githubusercontent.com/0-draft/dev.to/refs/heads/main/articles/assets/agentroi/cover.png?v=ca1968f1'
 id: 5190417
+date: '2026-12-05T11:44:31Z'
 ---
 
 I pay a monthly fee for Claude and wanted to know if it was a good deal. The usage trackers I tried answered a different question: how many tokens I burned, and what they would have cost on the API. What I wanted was that number divided by the fee, per subscription, so I wrote [agentroi](https://github.com/kanywst/agentroi).
