@@ -8,7 +8,9 @@ tags:
   - githubactions
   - security
 series: ShowDev
-cover_image: 'https://raw.githubusercontent.com/0-draft/dev.to/refs/heads/main/articles/assets/saysno-why-the-cloud-said-no/cover.png'
+cover_image: 'https://raw.githubusercontent.com/0-draft/dev.to/refs/heads/main/articles/assets/saysno-why-the-cloud-said-no/cover.png?v=4f7f52b9'
+id: 5190991
+date: '2026-12-05T13:09:09Z'
 ---
 
 A GitHub Actions job that assumes an AWS role through OIDC fails with one line:
