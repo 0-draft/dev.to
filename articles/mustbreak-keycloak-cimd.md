@@ -1,5 +1,5 @@
 ---
-title: 'Keycloak 26.8.2 fetches Client ID Metadata Documents from private addresses'
+title: Keycloak 26.8.2 fetches Client ID Metadata Documents from private addresses
 published: true
 description: 'I pointed the CIMD cases in mustbreak at Keycloak. 26.8.2 fetches a client_id URL on a private address, nightly refuses it. How the test tells a refusal from a broken setup, and the false pass I hit on the way.'
 tags:
@@ -8,7 +8,9 @@ tags:
   - mcp
   - keycloak
 series: ShowDev
-cover_image: 'https://raw.githubusercontent.com/0-draft/dev.to/refs/heads/main/articles/assets/mustbreak-keycloak-cimd/cover.png'
+cover_image: 'https://raw.githubusercontent.com/0-draft/dev.to/refs/heads/main/articles/assets/mustbreak-keycloak-cimd/cover.png?v=3626c12a'
+id: 5191015
+date: '2026-12-05T13:14:15Z'
 ---
 
 With OAuth Client ID Metadata Documents (CIMD), the `client_id` in an authorization request is a URL. The authorization server has never seen the client before, so it fetches that URL to learn the client's name and redirect URIs. MCP's 2026-07-28 authorization spec makes this the default way for a client to show up at a server it has no prior relationship with.
