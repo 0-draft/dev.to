@@ -1,5 +1,5 @@
 ---
-title: 'Giving an AI agent GitHub and AWS access without giving it a key'
+title: Giving an AI agent GitHub and AWS access without giving it a key
 published: true
 description: 'laissez is a CONNECT proxy that takes the agent''s SPIFFE identity and attaches a GitHub token or AWS session it mints for that agent alone. The agent never holds a long-lived secret. What it does, the output of a real run, and what it does not cover yet.'
 tags:
@@ -8,7 +8,9 @@ tags:
   - github
   - aws
 series: ShowDev
-cover_image: 'https://raw.githubusercontent.com/0-draft/dev.to/refs/heads/main/articles/assets/laissez-agent-credentials/cover.png'
+cover_image: 'https://raw.githubusercontent.com/0-draft/dev.to/refs/heads/main/articles/assets/laissez-agent-credentials/cover.png?v=054df7a7'
+id: 5191006
+date: '2026-12-05T13:12:01Z'
 ---
 
 The usual way to let a coding agent open a pull request is to put a personal access token in its environment. The usual way to let it read an S3 bucket is to put `AWS_ACCESS_KEY_ID` next to it. Both keys outlive the task by months, both can do more than the task needs, and the agent is the one process on the machine that reads untrusted text for a living. One prompt injection in a README and `env` goes out in a request body.
