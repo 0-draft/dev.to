@@ -1,14 +1,15 @@
 ---
 title: 'agentroi: are your AI coding subscriptions paying off?'
 published: false
-description: A Go CLI that reads the logs your coding agents already keep, prices them at API rates, and divides by what you pay each month.
+description: 'A Go CLI that reads the logs your coding agents already keep, prices them at API rates, and divides by what you pay each month.'
 tags:
   - showdev
   - ai
   - go
   - cli
 series: ShowDev
-cover_image: 'https://raw.githubusercontent.com/0-draft/dev.to/refs/heads/main/articles/assets/agentroi/cover.png'
+cover_image: 'https://raw.githubusercontent.com/0-draft/dev.to/refs/heads/main/articles/assets/agentroi/cover.png?v=ca1968f1'
+id: 5190417
 ---
 
 I pay a monthly fee for Claude and wanted to know if it was a good deal. The usage trackers I tried answered a different question: how many tokens I burned, and what they would have cost on the API. What I wanted was that number divided by the fee, per subscription, so I wrote [agentroi](https://github.com/kanywst/agentroi).
