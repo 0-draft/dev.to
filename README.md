@@ -17,7 +17,7 @@ Source for the articles auto-published under [`0-draft/dev.to`](https://github.c
 
 <!-- stats:start -->
 
-**154** articles (10 unpublished) · **144** live on dev.to · **168** reactions · **33** comments
+**159** articles (10 unpublished) · **149** live on dev.to · **170** reactions · **34** comments
 
 Most reacted: [RFC 8693 Deep Dive: Token Exchange](https://dev.to/kanywst/rfc-8693-deep-dive-token-exchange-310i) (13 reactions)
 

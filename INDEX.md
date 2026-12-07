@@ -2,18 +2,19 @@
 
 # Article index
 
-154 article(s) in this repository, 144 published to [dev.to/kanywst](https://dev.to/kanywst), across 26 series.
+159 article(s) in this repository, 149 published to [dev.to/kanywst](https://dev.to/kanywst), across 26 series.
 
 ## Series
 
-### ShowDev (46)
+### ShowDev (51)
 
 | Article | Tags | Published | Engagement | Source |
 | --- | --- | --- | --- | --- |
 | [a2claude Is Now a2acode: Any ACP Coding Agent Behind A2A](https://dev.to/kanywst/a2claude-is-now-a2acode-any-acp-coding-agent-behind-a2a-29ie) | `showdev`, `ai`, `agents`, `python` | 2026-11-14 | 0👍 | [src](./articles/a2acode.md) |
 | [a2claude: Turn Claude Code Into a Server Other AI Agents Can Call](https://dev.to/kanywst/a2claude-turn-claude-code-into-a-server-other-ai-agents-can-call-1mf6) | `showdev`, `ai`, `agents`, `python` | 2026-06-14 | 0👍 | [src](./articles/a2claude-claude-code-as-a2a-agent.md) |
+| [agentroi: are your AI coding subscriptions paying off?](https://dev.to/kanywst/agentroi-are-your-ai-coding-subscriptions-paying-off-55k2) | `showdev`, `ai`, `go`, `cli` | 2026-12-05 | 0👍 | [src](./articles/agentroi.md) |
 | [I Made Four Authorization Engines Answer the Same Questions](https://dev.to/kanywst/i-made-four-authorization-engines-answer-the-same-questions-5a96) | `showdev`, `authorization`, `security`, `webassembly` | 2026-09-12 | 1👍 · 1💬 | [src](./articles/authz-playground.md) |
-| [AWS Connectivity: Every Road From Your Network Into AWS, on One Map](https://dev.to/kanywst/aws-connectivity-every-road-from-your-network-into-aws-on-one-map-12dc) | `showdev`, `aws`, `networking`, `cloud` | 2026-11-14 | 0👍 | [src](./articles/aws-connectivity.md) |
+| [AWS Connectivity: Every Road From Your Network Into AWS, on One Map](https://dev.to/kanywst/aws-connectivity-every-road-from-your-network-into-aws-on-one-map-12dc) | `showdev`, `aws`, `networking`, `cloud` | 2026-11-14 | 1👍 | [src](./articles/aws-connectivity.md) |
 | [aws-credentials: STS and SigV4 as a Site You Can Click Through](https://dev.to/kanywst/aws-credentials-sts-and-sigv4-as-a-site-you-can-click-through-5e20) | `showdev`, `aws`, `security`, `iam` | 2026-11-14 | 0👍 | [src](./articles/aws-credentials.md) |
 | [A Blackjack Table That Lives in a README, Dealt by GitHub Actions](https://dev.to/kanywst/a-blackjack-table-that-lives-in-a-readme-dealt-by-github-actions-5g63) | `showdev`, `python`, `githubactions`, `gamedev` | 2026-11-15 | 0👍 | [src](./articles/blackjack-readme-table.md) |
 | [brtc (Brute-force Cost): A CLI Tool to Convert Password Strength into "Time to Crack and a Real USD Invoice"](https://dev.to/kanywst/brtc-a-cli-tool-to-convert-password-strength-into-time-to-crack-and-a-real-usd-invoice-24k9) | `security`, `go`, `cli`, `showdev` | 2026-03-08 | 1👍 | [src](./articles/brtc-password-cracking-cost.md) |
@@ -32,16 +33,20 @@
 | [I Just Wanted a Login Form: The "Swamp" of Complexity in the Modern Auth Ecosystem](https://dev.to/kanywst/i-just-wanted-a-login-form-the-swamp-of-complexity-in-the-modern-auth-ecosystem-23pm) | `showdev`, `authentication`, `authorization`, `security` | 2026-03-01 | 3👍 · 1💬 | [src](./articles/i-just-wanted-a-login-form.md) |
 | [I Log Every Movie I Watch as a Markdown File, Filed Through GitHub Issues](https://dev.to/kanywst/i-log-every-movie-i-watch-as-a-markdown-file-filed-through-github-issues-2o54) | `showdev`, `react`, `githubactions`, `movies` | 2026-11-14 | 0👍 | [src](./articles/i-watched-movies.md) |
 | [identity-deep-dive: A Weekly Briefing and a Sourced Spec Map for OAuth, WIMSE, and OpenID](https://dev.to/kanywst/identity-deep-dive-a-weekly-briefing-and-a-sourced-spec-map-for-oauth-wimse-and-openid-2hj8) | `showdev`, `oauth`, `security`, `identity` | 2026-11-14 | 0👍 | [src](./articles/identity-deep-dive-radar.md) |
+| [Introducing Dyokto: nine authorization projects in one org, and what the move broke](https://dev.to/kanywst/introducing-dyokto-nine-authorization-projects-in-one-org-and-what-the-move-broke-5713) | `opensource`, `security`, `authorization`, `github` | 2026-12-03 | 0👍 | [src](./articles/introducing-dyokto.md) |
 | [Introducing Omega: SPIFFE Workload Identity + AuthZEN Authorization in a Single Binary](https://dev.to/kanywst/introducing-omega-spiffe-workload-identity-authzen-authorization-in-a-single-binary-48j0) | `spiffe`, `authzen`, `security`, `opensource` | 2026-05-01 | 1👍 · 1💬 | [src](./articles/introducing-omega.md) |
 | [Introducing Zopa: a 60 KB authorization engine for proxy-wasm, written in Zig](https://dev.to/kanywst/introducing-zopa-a-60-kb-authorization-engine-for-proxy-wasm-written-in-zig-1l66) | `wasm`, `authorization`, `zig`, `opensource` | 2026-05-10 | 0👍 | [src](./articles/introducing-zopa.md) |
 | [IssueHub: Helping Beginners Find Their First OSS Contribution Opportunities](https://dev.to/kanywst/issuehub-helping-beginners-find-their-first-oss-contribution-opportunities-2g7k) | `showdev`, `oss`, `nextjs`, `typescript` | 2026-01-18 | 2👍 | [src](./articles/issuehub.md) |
 | [Secret Scanners Look for Credentials. I Wanted One That Looks for Me.](https://dev.to/kanywst/secret-scanners-look-for-credentials-i-wanted-one-that-looks-for-me-5adj) | `showdev`, `git`, `privacy`, `security` | 2026-11-04 | 0👍 | [src](./articles/kwangmyong.md) |
+| [Giving an AI agent GitHub and AWS access without giving it a key](https://dev.to/kanywst/giving-an-ai-agent-github-and-aws-access-without-giving-it-a-key-2770) | `security`, `ai`, `github`, `aws` | 2026-12-05 | 0👍 | [src](./articles/laissez-agent-credentials.md) |
 | [I Already Had a VHS Tape for Every README GIF. matinee Turns It Into a Narrated Video.](https://dev.to/kanywst/i-already-had-a-vhs-tape-for-every-readme-gif-matinee-turns-it-into-a-narrated-video-2k06) | `showdev`, `cli`, `terminal`, `video` | 2026-11-14 | 1👍 · 1💬 | [src](./articles/matinee.md) |
 | [mcp-opa-authz: Authorization Answers for Coding Agents, from the Policy Instead of a Guess](https://dev.to/kanywst/mcp-opa-authz-authorization-answers-for-coding-agents-from-the-policy-instead-of-a-guess-318l) | `showdev`, `mcp`, `opa`, `authorization` | 2026-11-14 | 1👍 · 1💬 | [src](./articles/mcp-opa-authz.md) |
+| [Keycloak 26.8.2 fetches Client ID Metadata Documents from private addresses](https://dev.to/kanywst/keycloak-2682-fetches-client-id-metadata-documents-from-private-addresses-5f5p) | `security`, `oauth`, `mcp`, `keycloak` | 2026-12-05 | 0👍 · 1💬 | [src](./articles/mustbreak-keycloak-cimd.md) |
 | [I Put Up a php2shell Page Before PHP's Fix Landed. There Is No Exploit on It.](https://dev.to/kanywst/i-put-up-a-php2shell-page-before-phps-fix-landed-there-is-no-exploit-on-it-11bn) | `showdev`, `php`, `security`, `webdev` | 2026-11-14 | 0👍 | [src](./articles/php2shell-anatomy.md) |
 | [prpr, a Terminal List of Every Open GitHub Pull Request I Can See](https://dev.to/kanywst/prpr-a-terminal-list-of-every-open-github-pull-request-i-can-see-3a2g) | `showdev`, `github`, `go`, `tui` | 2026-11-14 | 0👍 | [src](./articles/prpr.md) |
 | [Rapg: TUI-based Secret Manager](https://dev.to/kanywst/rapg-tui-based-secret-manager-4d7p) | `showdev`, `cli`, `go`, `security` | 2026-01-20 | 2👍 | [src](./articles/rapg-secure-tui-secret-manager.md) |
 | [S3 Atlas, Everything I Know About Amazon S3 on One Site](https://dev.to/kanywst/s3-atlas-everything-i-know-about-amazon-s3-on-one-site-3efn) | `showdev`, `aws`, `s3`, `storage` | 2026-11-14 | 0👍 | [src](./articles/s3-atlas.md) |
+| [saysno: Finding Out Why AWS or Entra Refused Your GitHub Actions OIDC Token](https://dev.to/kanywst/saysno-finding-out-why-aws-or-entra-refused-your-github-actions-oidc-token-3mhp) | `showdev`, `aws`, `githubactions`, `security` | 2026-12-05 | 0👍 | [src](./articles/saysno-why-the-cloud-said-no.md) |
 | [Let's Play Shogi: I Turned My GitHub Profile README Into a Playable Board](https://dev.to/kanywst/lets-play-shogi-i-turned-my-github-profile-readme-into-a-playable-board-333c) | `showdev`, `github`, `python`, `automation` | 2026-08-13 | 0👍 | [src](./articles/shogi-on-github-profile.md) |
 | [Stardust: The dashboard that transforms GitHub trends from "search" to "monitoring"](https://dev.to/kanywst/stardust-the-dashboard-that-transforms-github-trends-from-search-to-monitoring-5732) | `showdev`, `react`, `typescript`, `github` | 2026-02-01 | 1👍 | [src](./articles/stardust-deep-dive.md) |
 | [The Birth of Websites: A Visual Journey through IT History](https://dev.to/kanywst/the-birth-of-websites-a-visual-journey-through-it-history-444f) | `showdev`, `vue`, `webdev`, `history` | 2026-01-09 | 0👍 | [src](./articles/the-birth-of-websites.md) |
@@ -151,7 +156,7 @@
 | --- | --- | --- | --- | --- |
 | [eBPF: Experiencing eBPF with Cilium](https://dev.to/kanywst/ebpf-experiencing-ebpf-with-cilium-4k55) | `cilium`, `ebpf`, `kubernetes`, `network` | 2026-01-12 | 1👍 | [src](./articles/cilium-intro-ebpf-hands-on.md) |
 | [Linux File System Architecture: A Deep Dive into VFS, Inodes, and Storage](https://dev.to/kanywst/linux-file-system-architecture-a-deep-dive-into-vfs-inodes-and-storage-1n9) | `linux`, `kernel`, `systems`, `learning` | 2026-01-10 | 6👍 | [src](./articles/linux-file-system.md) |
-| [Linux Kernel Architecture: From Ring 0 to Network Stack & eBPF](https://dev.to/kanywst/linux-kernel-architecture-from-ring-0-to-network-stack-ebpf-6o0) | `linux`, `kernel`, `ebpf`, `programming` | 2026-01-10 | 2👍 | [src](./articles/linux-kernel.md) |
+| [Linux Kernel Architecture: From Ring 0 to Network Stack & eBPF](https://dev.to/kanywst/linux-kernel-architecture-from-ring-0-to-network-stack-ebpf-6o0) | `linux`, `kernel`, `ebpf`, `programming` | 2026-01-10 | 3👍 | [src](./articles/linux-kernel.md) |
 | [Linux Kernel Deep Dive: Zombie Processes and Modern Process Management](https://dev.to/kanywst/linux-kernel-deep-dive-zombie-processes-and-modern-process-management-1p1g) | `linux`, `kernel`, `container`, `ebpf` | 2026-02-05 | 1👍 | [src](./articles/linux-zombie-process.md) |
 | [The Magic of .sock: Why Modern Infrastructure Relies on Unix Domain Sockets](https://dev.to/kanywst/the-magic-of-sock-why-modern-infrastructure-relies-on-unix-domain-sockets-4ohl) | `linux`, `security`, `go`, `infrastructure` | 2026-01-15 | 0👍 | [src](./articles/unix-domain-socket.md) |
 
