@@ -36,7 +36,7 @@ The site is a single-page scrollytelling story, built with React, Vite, and Tail
 * **Tokens:** JWT, and the `"alg": "none"` footgun.
 * **Authorization:** RBAC, then ABAC (OPA, Cedar), then ReBAC (Zanzibar, SpiceDB, OpenFGA).
 * **Machine auth:** "It's just mTLS." Istio, SPIRE, OPA Gatekeeper, and Cilium, all for two containers that wanted to talk.
-* **AI agents (added December 2026):** The newest "user" is not a person. The section walks the delegation chain from you to the agent to the MCP server to your API. It shows how a [Token Exchange (RFC 8693)](https://dev.to/kanywst/rfc-8693-deep-dive-token-exchange-310i) `act` claim records who is acting for whom, and quotes the RFC: prior actors are "informational only". Next to that sits the MCP spec's authorization section. Its auth has been reworked across four revisions, and every one of them still says "Authorization is OPTIONAL."
+* **AI agents (added December 2026):** The newest "user" is not a person. The section walks the delegation chain from you to the agent to the MCP server to your API. It shows how a [Token Exchange (RFC 8693)](https://dev.to/kanywst/rfc-8693-deep-dive-token-exchange-310i) `act` claim records who is acting for whom, and quotes the RFC: prior actors are "informational only". Next to that sits the MCP spec's authorization section. Its auth has been reworked across four revisions (2025-03-26, 2025-06-18, 2025-11-25, 2026-07-28), and every one of them still says "Authorization is OPTIONAL."
 
 Every date, quote, and number on the site comes from a primary source (specs, RFCs, IETF datatracker, vendor docs). Only the commentary is unfair.
 
