@@ -1,7 +1,7 @@
 ---
 title: 'I Just Wanted a Login Form: The "Swamp" of Complexity in the Modern Auth Ecosystem'
 published: true
-description: '"ID and password are enough"—there was a time when I thought so, too. From forgotten passwords and social logins to SAML, RBAC, and ReBAC. This post explains the background and implementation of "I just wanted a login form."'
+description: '"ID and password are enough"—there was a time when I thought so, too. From forgotten passwords and social logins to SAML, RBAC, ReBAC, and AI agents. This post explains the background and implementation of "I just wanted a login form."'
 tags:
   - showdev
   - authentication
@@ -29,13 +29,16 @@ I developed a joke site called **"I just wanted a login form."** to express the 
 
 ![image](./assets/i-just-wanted-a-login-form/i-just-wanted-a-login-form.png)
 
-This site is built as a React SPA and visualizes the "excessive authentication requirements" that modern developers face.
+The site is a single-page scrollytelling story, built with React, Vite, and Tailwind CSS. You scroll, and the requirements keep coming:
 
-* **Endless Social Logins:** A wall of buttons covering everything from major providers to minor ones.
-* **Overly Strict Password Policies:** Validation that won't forgive you even if you use "uppercase, lowercase, numbers, and symbols."
-* **SAML / SSO / Enterprise Features:** Mockups of enterprise features that are absolutely unnecessary for personal development.
+* **Passwords → OAuth 2.0 / OIDC:** Users forget passwords, so you add "Sign in with Google" and learn that OAuth was never authentication.
+* **B2B:** LDAP, then SAML, then OIDC federation, then the invoice for the "SSO tax."
+* **Tokens:** JWT, and the `"alg": "none"` footgun.
+* **Authorization:** RBAC, then ABAC (OPA, Cedar), then ReBAC (Zanzibar, SpiceDB, OpenFGA).
+* **Machine auth:** "It's just mTLS." Istio, SPIRE, OPA Gatekeeper, and Cilium, all for two containers that wanted to talk.
+* **AI agents (added December 2026):** The newest "user" is not a person. The section walks the delegation chain from you to the agent to the MCP server to your API. It shows how a [Token Exchange (RFC 8693)](https://dev.to/kanywst/rfc-8693-deep-dive-token-exchange-310i) `act` claim records who is acting for whom, and quotes the RFC: prior actors are "informational only". Next to that sits the MCP spec's authorization section. Its auth has been reworked across four revisions (2025-03-26, 2025-06-18, 2025-11-25, 2026-07-28), and every one of them still says "Authorization is OPTIONAL."
 
-These are all answers from the modern ecosystem to the pure desire of "I just want to let users log in."
+Every date, quote, and number on the site comes from a primary source (specs, RFCs, IETF datatracker, vendor docs). Only the commentary is unfair.
 
 ## Inspiration
 
