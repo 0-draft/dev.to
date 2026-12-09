@@ -17,8 +17,8 @@ date: '2026-11-14T21:50:21Z'
 
 ccretro is a local web page that compares a period with the one before it, remembers what it suggested last time and checks it, plus a skill that turns the suggestions into real config.
 
-- Source: <https://github.com/0-draft/ccretro>
-- Run: `npx --allow-git=root github:0-draft/ccretro` (Node 20+, no runtime dependencies; npm 12 needs `--allow-git=root`)
+- Source: <https://github.com/0-draft/claude-code-retro>
+- Run: `npx --allow-git=root github:0-draft/claude-code-retro` (Node 20+, no runtime dependencies; npm 12 needs `--allow-git=root`)
 
 ![The top of a ccretro report: headline, KPI row with change against the previous 30 days, and a daily prompts chart](./assets/ccretro/report.png?v=3e9f7726)
 
@@ -71,7 +71,7 @@ Each run saves its suggestions to `~/.cache/ccretro/last-insight.json`. The next
 
 I seeded the fixture with three old suggestions: make a skill for "run the tests and fix whatever fails", add a Stop hook for em dashes, add CLAUDE.md to `src/blog`. The digest above shows why the first one is interesting: `run-tests` exists and gets called, and the prompt was still typed 26 times. The skill was made and the habit didn't change. That's the case a single `/insights` run can't see.
 
-Without a logged-in `claude`, or with `--no-ai`, you still get every number and rule-based suggestions, but no follow-up section. The rules are blunter. While writing this, I found they proposed turning "run the tests and fix wh" into a skill on the fixture, next to the existing `run-tests`. [#5](https://github.com/0-draft/ccretro/pull/5) fixed that: a repeated prompt that an existing skill or command name already covers is skipped, and titles are cut on a word boundary.
+Without a logged-in `claude`, or with `--no-ai`, you still get every number and rule-based suggestions, but no follow-up section. The rules are blunter. While writing this, I found they proposed turning "run the tests and fix wh" into a skill on the fixture, next to the existing `run-tests`. [#5](https://github.com/0-draft/claude-code-retro/pull/5) fixed that: a repeated prompt that an existing skill or command name already covers is skipped, and titles are cut on a word boundary.
 
 ## Share mode
 
@@ -94,7 +94,7 @@ REPEATED PROMPTS (normalised, count, #projects):
 The repo is also a Claude Code plugin:
 
 ```text
-/plugin marketplace add 0-draft/ccretro
+/plugin marketplace add 0-draft/claude-code-retro
 /plugin install ccretro@ccretro
 ```
 
@@ -102,4 +102,4 @@ The repo is also a Claude Code plugin:
 
 The SKILL.md opens with the line that sums up why it exists: "The report alone changes nothing."
 
-Source and issues: <https://github.com/0-draft/ccretro>
+Source and issues: <https://github.com/0-draft/claude-code-retro>

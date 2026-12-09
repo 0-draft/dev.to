@@ -17,8 +17,8 @@ Every "funny programming comics" list I have seen is a wall of English links. I 
 
 Most of those strips can't legally be redrawn. So the site has two kinds of entries, and the license picks which one a comic gets.
 
-- Source: <https://github.com/0-draft/wtfe2>
-- Site: <https://0-draft.github.io/wtfe2/> (Japanese at `/ja/`)
+- Source: <https://github.com/0-draft/engineering-comics>
+- Site: <https://0-draft.github.io/engineering-comics/> (Japanese at `/ja/`)
 
 ![TurnOff.us "git submodules adoption flow": the original on the left, the Japanese edition on the right](./assets/wtfe2/compare-git-submodules.png?v=5d6a3a15)
 
@@ -116,4 +116,4 @@ Each page also has a transcript in both languages, xkcd's hover text translated,
 
 If you made one of these comics and want something changed or removed, open an issue on the repo. Requests from creators come first.
 
-Source and issues: <https://github.com/0-draft/wtfe2>
+Source and issues: <https://github.com/0-draft/engineering-comics>

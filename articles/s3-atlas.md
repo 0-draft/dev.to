@@ -15,8 +15,8 @@ date: '2026-11-14T21:50:30Z'
 
 I wrote an [S3 deep dive](https://dev.to/kanywst/aws-s3-deep-dive-17f3) earlier this year. It was one article, and it kept growing questions it couldn't hold: what does this workload cost in Glacier Instant Retrieval versus R2, which `aws s3` commands delete things, who actually left S3 and why. So I kept going until it was a site.
 
-- Source: <https://github.com/0-draft/s3-atlas>
-- Live: <https://0-draft.github.io/s3-atlas/>
+- Source: <https://github.com/0-draft/aws-s3>
+- Live: <https://0-draft.github.io/aws-s3/>
 
 ![S3 Atlas home page: the storage classes stacked as a water column, Express One Zone at the surface and Glacier Deep Archive at the bottom, with $/GB-month for each](./assets/s3-atlas/hero.png?v=95a1e6b0)
 
@@ -79,4 +79,4 @@ $ npx vitest run
       Tests  43 passed (43)
 ```
 
-S3 Atlas is an independent study guide, not affiliated with AWS. Corrections are welcome as issues: <https://github.com/0-draft/s3-atlas>
+S3 Atlas is an independent study guide, not affiliated with AWS. Corrections are welcome as issues: <https://github.com/0-draft/aws-s3>
