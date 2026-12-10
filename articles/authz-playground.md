@@ -17,8 +17,8 @@ date: '2026-09-12T07:11:35Z'
 
 So I gave four of them the same rules and ran every possible request through all four at once.
 
-- **Live demo:** [https://0-draft.github.io/authz-playground/](https://0-draft.github.io/authz-playground/)
-- **Repo:** [0-draft/authz-playground](https://github.com/0-draft/authz-playground)
+- **Live demo:** [https://0-draft.github.io/authz-side-by-side/](https://0-draft.github.io/authz-side-by-side/)
+- **Repo:** [0-draft/authz-side-by-side](https://github.com/0-draft/authz-side-by-side)
 
 ![One question, every engine, every hour of the day](./assets/authz-playground/day.png?v=6f3b819c)
 
@@ -63,4 +63,4 @@ No backend. Cedar through its official wasm bindings, Casbin's TypeScript build,
 
 If you try that last one, restrict the builtins. I shipped the default set, which left `http.send` reachable from pasted Rego. It fired a request from the visitor's browser and deadlocked the Go runtime for the rest of the session.
 
-Have a go at stage 3 and drag across the chart: [0-draft.github.io/authz-playground](https://0-draft.github.io/authz-playground/)
+Have a go at stage 3 and drag across the chart: [0-draft.github.io/authz-side-by-side](https://0-draft.github.io/authz-side-by-side/)
