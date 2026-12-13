@@ -56,7 +56,7 @@ MFA does nothing against a pre-auth flaw. An offline backup lets you recover fro
 
 ## Cases, in the organizations' own words
 
-[Chapter 4](https://0-draft.github.io/ransomware-via-vpn/cases/) has 15 real incidents, including Asahi Group, ASKUL, three Japanese hospitals and Colonial Pipeline. Each is based only on the organization's own statement or an official investigation report. If an organization wrote "network device", the page says "network device". Nine of the 15 name a VPN appliance.
+[Chapter 4](https://0-draft.github.io/ransomware-via-vpn/cases/) has 19 real incidents, including Asahi Group, ASKUL, three Japanese hospitals and Colonial Pipeline. Each is based only on the organization's own statement or an official investigation report. If an organization wrote "network device", the page says "network device". Twelve of the 19 name a VPN appliance.
 
 ## How the numbers were checked
 
