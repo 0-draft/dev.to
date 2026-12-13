@@ -8,8 +8,9 @@ tags:
   - opensource
   - history
 series: ShowDev
-cover_image: 'https://raw.githubusercontent.com/0-draft/dev.to/refs/heads/main/articles/assets/codename-name-origins/cover.png'
+cover_image: 'https://raw.githubusercontent.com/0-draft/dev.to/refs/heads/main/articles/assets/codename-name-origins/cover.png?v=fdcf561b'
 date: '2026-12-17T14:00:00Z'
+id: 5256410
 ---
 
 Spotify is supposed to be "spot" plus "identify". According to Daniel Ek, it started as a mistake. He and Martin Lorentzon were shouting name ideas between rooms, Ek misheard something Lorentzon said as "Spotify", and they came up with the spot-and-identify story afterwards because the real one was embarrassing.
@@ -19,7 +20,7 @@ A lot of name stories are like that. Yahoo's "Yet Another Hierarchical Officious
 - Site: <https://kanywst.github.io/codename/> (Japanese at `/ja/`)
 - Source: <https://github.com/kanywst/codename>
 
-![Codename's Spotify page: "A misheard word; spot + identify was added afterwards", with a Disputed badge above the origin story](./assets/codename-name-origins/name-spotify.png)
+![Codename's Spotify page: "A misheard word; spot + identify was added afterwards", with a Disputed badge above the origin story](./assets/codename-name-origins/name-spotify.png?v=57690d67)
 
 ## 161 names, 20 of them disputed
 
@@ -43,7 +44,7 @@ The biggest group surprised me: renamed. 55 of the 161 started life under a diff
 
 The other half of the site is release codenames, the conventions that turn a product line into a series. There are 16 of them, each with the series in release order.
 
-![Codename's Debian page: every release from buzz (1.1) to trixie (13), with sid marked as unstable and never released](./assets/codename-name-origins/rule-debian.png)
+![Codename's Debian page: every release from buzz (1.1) to trixie (13), with sid marked as unstable and never released](./assets/codename-name-origins/rule-debian.png?v=075ee98f)
 
 Debian names every release after a Toy Story character because Bruce Perens, Debian Project Leader at the time, also worked at Pixar. Unstable is always sid, the neighbour kid who breaks toys.
 
