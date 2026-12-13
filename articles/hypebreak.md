@@ -8,8 +8,9 @@ tags:
   - typescript
   - webdev
 series: ShowDev
-cover_image: 'https://raw.githubusercontent.com/0-draft/dev.to/refs/heads/main/articles/assets/hypebreak/cover.png'
+cover_image: 'https://raw.githubusercontent.com/0-draft/dev.to/refs/heads/main/articles/assets/hypebreak/cover.png?v=70f1f893'
 date: '2026-12-15T14:00:00Z'
+id: 5256414
 ---
 
 Every few years a company somewhere announces that engineers are no longer needed, because this year's thing will do the work. Only the thing changes. I made a small game about the night after that email.
@@ -34,7 +35,7 @@ The title screen asks which year it is. The story stays the same and the hype ch
 | 2016 | Blockchain IoT Big Data Platform |
 | 2026 | AI Engineer |
 
-![The title screen in all four eras: amber for 1999, blue for 2008, purple for 2016, green for 2026](./assets/hypebreak/eras.png)
+![The title screen in all four eras: amber for 1999, blue for 2008, purple for 2016, green for 2026](./assets/hypebreak/eras.png?v=27f5eff3)
 
 Each era has its own phosphor color, boot log, intercepted chat messages, invoice and endings. In 2026 the boot log reports `61440MB in use by agents` and `Agent requested prod access. Auto-approved`. In 1999 it warns that the year field is two digits and it's assuming 19xx.
 
@@ -44,7 +45,7 @@ You type commands into a terminal. `help` lists them, and the buttons under the 
 
 The "hacking" is puzzle solving. Every password is planted somewhere in the world: a note to yourself, a handover document from someone who quit ten years ago, a chat log, a cat's birthday. In the first mission your toolkit's passphrase is the number of paid leave days the company still owes you, and only `whoami` remembers it.
 
-![Mission 1: breaching the gateway signature from a list of buzzwords while an intercepted vendor message announces a price increase](./assets/hypebreak/gateway-breach.png)
+![Mission 1: breaching the gateway signature from a list of buzzwords while an intercepted vendor message announces a price increase](./assets/hypebreak/gateway-breach.png?v=a7567276)
 
 The gateway is guarded by a 7-letter signature. Gossip on the relay says it changes every quarter and is currently "the word management says most in meetings". You get a list of candidates (ROADMAP, BACKLOG, PIVOTED, MINDSET...), and each wrong guess tells you how many letters are in the right place. You have four tries.
 
