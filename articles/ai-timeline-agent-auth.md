@@ -8,8 +8,9 @@ tags:
   - oauth
   - ai
 series: ShowDev
-cover_image: 'https://raw.githubusercontent.com/0-draft/dev.to/refs/heads/main/articles/assets/ai-timeline-agent-auth/cover.png'
+cover_image: 'https://raw.githubusercontent.com/0-draft/dev.to/refs/heads/main/articles/assets/ai-timeline-agent-auth/cover.png?v=1d7ed3b6'
 date: '2026-12-16T14:00:00Z'
+id: 5262735
 ---
 
 If you run a remote MCP server behind OAuth, you need to know which clients can actually sign in to it. Does Cursor do Dynamic Client Registration? Does Codex CLI read protected resource metadata? Has anyone besides VS Code shipped Client ID Metadata Documents?
@@ -19,7 +20,7 @@ I couldn't find one place that answered this with dates and sources, so I built 
 - Site: <https://0-draft.github.io/ai-timeline/matrix/> (Japanese: <https://0-draft.github.io/ai-timeline/ja/matrix/>)
 - Source: <https://github.com/0-draft/ai-timeline>
 
-![The client support table in December 2026: 11 clients down the side, 7 features across the top, each cell showing the month support appeared](https://raw.githubusercontent.com/0-draft/dev.to/refs/heads/main/articles/assets/ai-timeline-agent-auth/matrix-dec-2026.png)
+![The client support table in December 2026: 11 clients down the side, 7 features across the top, each cell showing the month support appeared](https://raw.githubusercontent.com/0-draft/dev.to/refs/heads/main/articles/assets/ai-timeline-agent-auth/matrix-dec-2026.png?v=3bdb086d)
 
 ## The table
 
@@ -43,7 +44,7 @@ Each filled cell has a date, the page it came from, and a phrase copied from tha
 
 There is a slider over the table. Move it to July 2025 and only 32 of the 65 are there yet.
 
-![The same table set to July 2025: 32 of 65 cells filled, the rest hatched as not yet supported](https://raw.githubusercontent.com/0-draft/dev.to/refs/heads/main/articles/assets/ai-timeline-agent-auth/matrix-jul-2025.png)
+![The same table set to July 2025: 32 of 65 cells filled, the rest hatched as not yet supported](https://raw.githubusercontent.com/0-draft/dev.to/refs/heads/main/articles/assets/ai-timeline-agent-auth/matrix-jul-2025.png?v=adc47861)
 
 CIMD is the clearest case. VS Code had it in November 2025. Claude Code followed in March 2026 (v2.1.81), Zed and Goose in April, Codex CLI in August. Anthropic's web and desktop apps and ChatGPT document it now, but I have no first-ship date for them.
 
