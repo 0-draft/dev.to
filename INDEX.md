@@ -2,17 +2,18 @@
 
 # Article index
 
-159 article(s) in this repository, 149 published to [dev.to/kanywst](https://dev.to/kanywst), across 26 series.
+162 article(s) in this repository, 149 published to [dev.to/kanywst](https://dev.to/kanywst), across 26 series.
 
 ## Series
 
-### ShowDev (51)
+### ShowDev (54)
 
 | Article | Tags | Published | Engagement | Source |
 | --- | --- | --- | --- | --- |
 | [a2claude Is Now a2acode: Any ACP Coding Agent Behind A2A](https://dev.to/kanywst/a2claude-is-now-a2acode-any-acp-coding-agent-behind-a2a-29ie) | `showdev`, `ai`, `agents`, `python` | 2026-11-14 | 0👍 | [src](./articles/a2acode.md) |
 | [a2claude: Turn Claude Code Into a Server Other AI Agents Can Call](https://dev.to/kanywst/a2claude-turn-claude-code-into-a-server-other-ai-agents-can-call-1mf6) | `showdev`, `ai`, `agents`, `python` | 2026-06-14 | 0👍 | [src](./articles/a2claude-claude-code-as-a2a-agent.md) |
 | [agentroi: are your AI coding subscriptions paying off?](https://dev.to/kanywst/agentroi-are-your-ai-coding-subscriptions-paying-off-55k2) | `showdev`, `ai`, `go`, `cli` | 2026-12-05 | 0👍 | [src](./articles/agentroi.md) |
+| Which AI Clients Can Sign In to an MCP Server, and Since When | `showdev`, `mcp`, `oauth`, `ai` | draft |  | [src](./articles/ai-timeline-agent-auth.md) |
 | [I Made Four Authorization Engines Answer the Same Questions](https://dev.to/kanywst/i-made-four-authorization-engines-answer-the-same-questions-5a96) | `showdev`, `authorization`, `security`, `webassembly` | 2026-09-12 | 1👍 · 1💬 | [src](./articles/authz-playground.md) |
 | [AWS Connectivity: Every Road From Your Network Into AWS, on One Map](https://dev.to/kanywst/aws-connectivity-every-road-from-your-network-into-aws-on-one-map-12dc) | `showdev`, `aws`, `networking`, `cloud` | 2026-11-14 | 1👍 | [src](./articles/aws-connectivity.md) |
 | [aws-credentials: STS and SigV4 as a Site You Can Click Through](https://dev.to/kanywst/aws-credentials-sts-and-sigv4-as-a-site-you-can-click-through-5e20) | `showdev`, `aws`, `security`, `iam` | 2026-11-14 | 0👍 | [src](./articles/aws-credentials.md) |
@@ -22,6 +23,7 @@
 | [I built chainscope: reading supply chain attacks across 6 surfaces, one slide at a time](https://dev.to/kanywst/i-built-chainscope-reading-supply-chain-attacks-across-6-surfaces-one-slide-at-a-time-28mc) | `security`, `supplychain`, `showdev` | 2026-04-29 | 0👍 | [src](./articles/chainscope-supply-chain-six-surfaces.md) |
 | [Disk Viewers Show Sizes. I Wanted One That Says Who Put the Bytes There.](https://dev.to/kanywst/disk-viewers-show-sizes-i-wanted-one-that-says-who-put-the-bytes-there-318h) | `showdev`, `go`, `macos`, `cli` | 2026-11-14 | 0👍 · 1💬 | [src](./articles/chonk.md) |
 | [A Repo That Makes Claude Correct My English Instead of Writing It](https://dev.to/kanywst/a-repo-that-makes-claude-correct-my-english-instead-of-writing-it-2g9m) | `showdev`, `claude`, `english`, `learning` | 2026-11-14 | 0👍 | [src](./articles/claude-english-coach.md) |
+| Spotify Was a Misheard Word: 161 Tech Name Origins, Each With Its Sources | `showdev`, `astro`, `opensource`, `history` | draft |  | [src](./articles/codename-name-origins.md) |
 | [What Coding Agents Leave in Public Git Repos](https://dev.to/kanywst/what-coding-agents-leave-in-public-git-repos-nm1) | `ai`, `git`, `privacy`, `security` | 2026-11-04 | 2👍 | [src](./articles/coding-agents-leave-in-public-repos.md) |
 | [Galick: I built the ultimate Load Testing tool (Go + Starlark)](https://dev.to/kanywst/galick-i-built-the-ultimate-load-testing-tool-go-starlark-ipc) | `showdev`, `go`, `performance`, `testing` | 2026-01-20 | 1👍 · 3💬 | [src](./articles/galick-load-testing.md) |
 | [gmk(Git Mark): Stop Typing Git URLs](https://dev.to/kanywst/gmk-stop-typing-git-urls-a7) | `showdev`, `rust`, `cli`, `git` | 2026-01-16 | 0👍 | [src](./articles/gmk.md) |
@@ -30,6 +32,7 @@
 | [Hacker Heuristics: Mental Shortcuts for Surviving a World Without 'Correct' Answers](https://dev.to/kanywst/hacker-heuristics-mental-shortcuts-for-surviving-a-world-without-correct-answers-4725) | `engineering`, `design`, `architecture`, `showdev` | 2026-02-15 | 1👍 | [src](./articles/heuristics.md) |
 | [One Chat Message, Followed From Send to Read](https://dev.to/kanywst/one-chat-message-followed-from-send-to-read-18kg) | `showdev`, `webdev`, `architecture`, `security` | 2026-11-21 | 1👍 | [src](./articles/how-chat-apps-work.md) |
 | [howbad: What a Prompt-Injected Coding Agent Could Do With the Credentials on Your Machine](https://dev.to/kanywst/howbad-what-a-prompt-injected-coding-agent-could-do-with-the-credentials-on-your-machine-49pd) | `showdev`, `security`, `ai`, `go` | 2026-11-14 | 0👍 | [src](./articles/howbad.md) |
+| HYPEBREAK: A Fake-Terminal Hacker Game Where Your Replacement Is This Year's Hype | `showdev`, `gamedev`, `typescript`, `webdev` | draft |  | [src](./articles/hypebreak.md) |
 | [I Just Wanted a Login Form: The "Swamp" of Complexity in the Modern Auth Ecosystem](https://dev.to/kanywst/i-just-wanted-a-login-form-the-swamp-of-complexity-in-the-modern-auth-ecosystem-23pm) | `showdev`, `authentication`, `authorization`, `security` | 2026-03-01 | 3👍 · 1💬 | [src](./articles/i-just-wanted-a-login-form.md) |
 | [I Log Every Movie I Watch as a Markdown File, Filed Through GitHub Issues](https://dev.to/kanywst/i-log-every-movie-i-watch-as-a-markdown-file-filed-through-github-issues-2o54) | `showdev`, `react`, `githubactions`, `movies` | 2026-11-14 | 0👍 | [src](./articles/i-watched-movies.md) |
 | [identity-deep-dive: A Weekly Briefing and a Sourced Spec Map for OAuth, WIMSE, and OpenID](https://dev.to/kanywst/identity-deep-dive-a-weekly-briefing-and-a-sourced-spec-map-for-oauth-wimse-and-openid-2hj8) | `showdev`, `oauth`, `security`, `identity` | 2026-11-14 | 0👍 | [src](./articles/identity-deep-dive-radar.md) |
