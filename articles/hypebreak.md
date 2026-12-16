@@ -10,6 +10,7 @@ tags:
 series: ShowDev
 cover_image: 'https://raw.githubusercontent.com/0-draft/dev.to/refs/heads/main/articles/assets/hypebreak/cover.png?v=70f1f893'
 id: 5256414
+date: '2026-12-16T03:28:07Z'
 ---
 
 Every few years a company somewhere announces that engineers are no longer needed, because this year's thing will do the work. Only the thing changes. I made a small game about the night after that email.
