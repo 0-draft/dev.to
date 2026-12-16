@@ -10,6 +10,7 @@ tags:
 series: ShowDev
 cover_image: 'https://raw.githubusercontent.com/0-draft/dev.to/refs/heads/main/articles/assets/ai-timeline-agent-auth/cover.png?v=1d7ed3b6'
 id: 5262735
+date: '2026-12-16T15:04:30Z'
 ---
 
 If you run a remote MCP server behind OAuth, you need to know which clients can actually sign in to it. Does Cursor do Dynamic Client Registration? Does Codex CLI read protected resource metadata? Has anyone besides VS Code shipped Client ID Metadata Documents?
