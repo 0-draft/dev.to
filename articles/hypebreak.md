@@ -1,6 +1,6 @@
 ---
 title: 'HYPEBREAK: A Fake-Terminal Hacker Game Where Your Replacement Is This Year''s Hype'
-published: false
+published: true
 description: 'A browser game in a fake terminal. Your company replaced you with the hype of the year (Y2K suite, Web 2.0 platform, blockchain, AI engineer), and tonight you break back in to show everyone what it really is. Six missions, four eras, English and Japanese.'
 tags:
   - showdev
@@ -9,7 +9,6 @@ tags:
   - webdev
 series: ShowDev
 cover_image: 'https://raw.githubusercontent.com/0-draft/dev.to/refs/heads/main/articles/assets/hypebreak/cover.png?v=70f1f893'
-date: '2026-12-15T14:00:00Z'
 id: 5256414
 ---
 
