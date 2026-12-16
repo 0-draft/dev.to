@@ -1,6 +1,6 @@
 ---
 title: 'Which AI Clients Can Sign In to an MCP Server, and Since When'
-published: false
+published: true
 description: 'A table of 11 AI clients against 7 MCP and OAuth features (remote servers, OAuth, DCR, protected resource metadata, CIMD, elicitation). 65 of the 77 cells have a dated source and a quoted phrase; the other 12 are left blank on purpose.'
 tags:
   - showdev
@@ -9,7 +9,6 @@ tags:
   - ai
 series: ShowDev
 cover_image: 'https://raw.githubusercontent.com/0-draft/dev.to/refs/heads/main/articles/assets/ai-timeline-agent-auth/cover.png?v=1d7ed3b6'
-date: '2026-12-16T14:00:00Z'
 id: 5262735
 ---
 
