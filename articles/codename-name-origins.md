@@ -1,6 +1,6 @@
 ---
 title: 'Spotify Was a Misheard Word: 161 Tech Name Origins, Each With Its Sources'
-published: false
+published: true
 description: 'Codename collects where company, product and open-source names come from, and the rules behind release codenames like Debian''s Toy Story characters. Every story cites its sources, and the ones that are myths or still argued about say so.'
 tags:
   - showdev
@@ -9,7 +9,6 @@ tags:
   - history
 series: ShowDev
 cover_image: 'https://raw.githubusercontent.com/0-draft/dev.to/refs/heads/main/articles/assets/codename-name-origins/cover.png?v=fdcf561b'
-date: '2026-12-17T14:00:00Z'
 id: 5256410
 ---
 
