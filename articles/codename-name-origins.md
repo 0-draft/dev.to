@@ -10,6 +10,7 @@ tags:
 series: ShowDev
 cover_image: 'https://raw.githubusercontent.com/0-draft/dev.to/refs/heads/main/articles/assets/codename-name-origins/cover.png?v=fdcf561b'
 id: 5256410
+date: '2026-12-17T16:17:02Z'
 ---
 
 Spotify is supposed to be "spot" plus "identify". According to Daniel Ek, it started as a mistake. He and Martin Lorentzon were shouting name ideas between rooms, Ek misheard something Lorentzon said as "Spotify", and they came up with the spot-and-identify story afterwards because the real one was embarrassing.
