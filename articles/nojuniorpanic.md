@@ -8,7 +8,8 @@ tags:
   - webdev
   - mentalhealth
 series: ShowDev
-cover_image: 'https://raw.githubusercontent.com/0-draft/dev.to/refs/heads/main/articles/assets/nojuniorpanic/cover.png'
+cover_image: 'https://raw.githubusercontent.com/0-draft/dev.to/refs/heads/main/articles/assets/nojuniorpanic/cover.png?v=7e4d11a6'
+id: 5340882
 ---
 
 Someone junior to you is better at something. That's normal. What you do next is what matters.
@@ -22,7 +23,7 @@ That's the whole page. I made a small site that says it, for engineers who get a
 
 A design review. You froze on a question and your junior answered it. Afterwards, in DM, there are two ways it can go:
 
-![Two Slack DMs side by side. Don't: "Btw, I was about to say that." (You weren't.) Junior: "Ah, sorry." Do: "Thanks for jumping in back there. How did you know that?" Junior: "No worries, I'd just happened to look into it."](./assets/nojuniorpanic/chat.png)
+![Two Slack DMs side by side. Don't: "Btw, I was about to say that." (You weren't.) Junior: "Ah, sorry." Do: "Thanks for jumping in back there. How did you know that?" Junior: "No worries, I'd just happened to look into it."](./assets/nojuniorpanic/chat.png?v=49f6e144)
 
 Under that, three things worth knowing:
 
