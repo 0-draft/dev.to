@@ -8,7 +8,8 @@ tags:
   - psychology
   - opensource
 series: ShowDev
-cover_image: 'https://raw.githubusercontent.com/0-draft/dev.to/refs/heads/main/articles/assets/business-laws-how-true/cover.png'
+cover_image: 'https://raw.githubusercontent.com/0-draft/dev.to/refs/heads/main/articles/assets/business-laws-how-true/cover.png?v=cd0a0cca'
+id: 5340914
 ---
 
 Sell shovels in a gold rush. The 2-6-2 rule. Cross the chasm. Business writing is full of laws like these, and they get quoted the same way whether they come from a replicated experiment or from nowhere at all.
