@@ -1,5 +1,5 @@
 ---
-title: 'I Looked Up Where Six Web Design Rules Come From'
+title: I Looked Up Where Six Web Design Rules Come From
 published: true
 description: 'Miller''s 7±2, the 400 ms Doherty threshold, three clicks and three more, next to what their sources say.'
 tags:
@@ -8,7 +8,9 @@ tags:
   - design
   - ai
 series: ShowDev
-cover_image: 'https://raw.githubusercontent.com/0-draft/dev.to/refs/heads/main/articles/assets/sutnar-web-design-rules/cover.png'
+cover_image: 'https://raw.githubusercontent.com/0-draft/dev.to/refs/heads/main/articles/assets/sutnar-web-design-rules/cover.png?v=dee4ee6f'
+id: 5371072
+date: '2026-12-25T19:57:59Z'
 ---
 
 I've been collecting web design notes, each with a link and a quote from the source. Some of the best-known rules didn't match theirs.
@@ -29,11 +31,11 @@ The notes are on a site called sutnar.
 
 The first page is one inbox in 22 styles from 1993 to 2026. The HTML stays the same and only the CSS changes.
 
-![An inbox in the glossy style of 2006, above a row of years from 1993 to 2026](./assets/sutnar-web-design-rules/history.png)
+![An inbox in the glossy style of 2006, above a row of years from 1993 to 2026](./assets/sutnar-web-design-rules/history.png?v=f3606b2f)
 
 There's also a picker for current looks and layouts. It gives you a brief to paste into a coding agent.
 
-![The picker: a sample order app on the left, tiles for 22 looks on the right](./assets/sutnar-web-design-rules/picker.png)
+![The picker: a sample order app on the left, tiles for 22 looks on the right](./assets/sutnar-web-design-rules/picker.png?v=13145448)
 
 Or install the notes as a skill:
 
