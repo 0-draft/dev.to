@@ -15,8 +15,8 @@ date: '2026-12-23T16:35:24Z'
 
 I made a PayPal mafia map for Japan: 267 founders, the 60 companies they used to work at, and the 258 companies they started.
 
-- Site: <https://kanywst.github.io/mafia-jp/> (Japanese: <https://kanywst.github.io/mafia-jp/ja/>)
-- Source: <https://github.com/kanywst/mafia-jp>
+- Site: <https://kanywst.github.io/paypals-of-japan/> (Japanese: <https://kanywst.github.io/paypals-of-japan/ja/>)
+- Source: <https://github.com/kanywst/paypals-of-japan>
 
 ![Top page with Recruit selected, showing its alumni and the companies they founded](./assets/mafia-jp-founder-networks/home.png?v=eb2dfd98)
 
@@ -41,6 +41,6 @@ Each person has a page with the line that says they worked there. This is Shinta
 
 ![Shintaro Yamada's page, with a quote from Mercari's securities report](./assets/mafia-jp-founder-networks/person.png?v=ecaa1f82)
 
-Internships don't count, and I left out anyone I couldn't find a source for, so people are missing. If you know one, [open an issue](https://github.com/kanywst/mafia-jp/issues/new) with a link.
+Internships don't count, and I left out anyone I couldn't find a source for, so people are missing. If you know one, [open an issue](https://github.com/kanywst/paypals-of-japan/issues/new) with a link.
 
-The data is also there as [CSV](https://kanywst.github.io/mafia-jp/founders.csv) and [JSON](https://kanywst.github.io/mafia-jp/founders.json).
+The data is also there as [CSV](https://kanywst.github.io/paypals-of-japan/founders.csv) and [JSON](https://kanywst.github.io/paypals-of-japan/founders.json).
