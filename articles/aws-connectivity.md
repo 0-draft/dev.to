@@ -17,9 +17,9 @@ Every AWS networking page I read was correct and covered one service. Site-to-Si
 
 So I drew all the roads on one map and made each one drivable.
 
-- Source: <https://github.com/0-draft/aws-connectivity>
-- Site: <https://0-draft.github.io/aws-connectivity/> ([日本語](https://0-draft.github.io/aws-connectivity/?lang=ja))
-- Direct Connect deep dive: <https://0-draft.github.io/aws-connectivity/direct-connect/>
+- Source: <https://github.com/0-draft/aws-notes/tree/main/guides/connectivity>
+- Site: <https://0-draft.github.io/aws-notes/connectivity/> ([日本語](https://0-draft.github.io/aws-notes/connectivity/?lang=ja))
+- Direct Connect deep dive: <https://0-draft.github.io/aws-notes/connectivity/direct-connect/>
 
 ![The AWS Connectivity map: every road from your network into AWS, here stepping a packet over Site-to-Site VPN, with a note that ESP wrapping drops the inner MTU to 1446](./assets/aws-connectivity/map.png?v=03d30f65)
 
@@ -112,10 +112,10 @@ The second page drives one road part by part: the physical path from your router
 
 ## How it is kept honest
 
-Every number on the site traces to a research note in [`docs/`](https://github.com/0-draft/aws-connectivity/tree/main/docs), each with links to the AWS documentation, What's New post or Price List API entry it came from. Facts were verified on 2026-10-10 (2026-10-12 for the deep dive), and prices, quotas and launches re-checked on 2026-11-09. A workflow opens a monthly issue to do that again.
+Every number on the site traces to a research note in [`docs/`](https://github.com/0-draft/aws-notes/tree/main/guides/connectivity/docs), each with links to the AWS documentation, What's New post or Price List API entry it came from. Facts were verified on 2026-10-10 (2026-10-12 for the deep dive), and prices, quotas and launches re-checked on 2026-11-09. A weekly workflow lists what AWS changed since, so it gets checked again.
 
 The logic behind each lab (path selection, scale, cost, MTU, resiliency, LAG) is plain TypeScript with Vitest tests next to it. `npx vitest run` passes 244 tests. CI also runs Playwright with axe WCAG 2.2 AA checks on desktop and phone, in English and Japanese, light and dark.
 
 It is an independent explainer, not affiliated with AWS. Prices and quotas move; check the docs before you buy a circuit.
 
-If a number on it is wrong or stale, open an issue: <https://github.com/0-draft/aws-connectivity/issues>
+If a number on it is wrong or stale, open an issue: <https://github.com/0-draft/aws-notes/issues>

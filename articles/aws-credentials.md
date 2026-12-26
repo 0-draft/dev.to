@@ -15,8 +15,8 @@ date: '2026-11-14T21:50:24Z'
 
 I already wrote an [AWS STS Deep Dive](https://dev.to/kanywst/aws-sts-deep-dive-19ha) and an [AWS SigV4 and SigV4A Deep Dive](https://dev.to/kanywst/aws-sigv4-and-sigv4a-deep-dive-12li). Some of it doesn't fit in prose. "Where does a call to `sts.amazonaws.com` get served?" depends on five inputs, and a paragraph can only walk one combination at a time. So I turned it into a site where you set the inputs and it draws the answer.
 
-- Source: <https://github.com/0-draft/aws-credentials>
-- Site: <https://0-draft.github.io/aws-credentials/> ([日本語](https://0-draft.github.io/aws-credentials/?lang=ja))
+- Source: <https://github.com/0-draft/aws-notes/tree/main/guides/credentials>
+- Site: <https://0-draft.github.io/aws-notes/credentials/> ([日本語](https://0-draft.github.io/aws-notes/credentials/?lang=ja))
 
 ![The hero: pick who is asking STS for credentials and it prints their credential pass with an expiry countdown](./assets/aws-credentials/hero.png?v=320e0ecc)
 
@@ -56,7 +56,7 @@ Upload Archive  e8ba379a747bc294584102fd2430f7a563696740882e149c87b15754e7c10a89
 
 The obvious explanation would be the two headers the page's request syntax shows but its canonical request leaves out, `x-amz-archive-description` and `x-amz-sha256-tree-hash`. Adding them gives a third value. The payload hash on the page is correct, only the signature is off. So the test asserts the canonical request against AWS and the signature against the independent implementation, with a comment saying which is which. Deleting the failing case would have been easier.
 
-The notes in [`docs/signing/05-verification.md`](https://github.com/0-draft/aws-credentials/blob/main/docs/signing/05-verification.md) also say where the evidence is weaker. SigV4a key derivation has no AWS test vector, only pseudocode, so it is checked against a second implementation of that pseudocode. That rules out typos, not a shared misreading.
+The notes in [`docs/signing/05-verification.md`](https://github.com/0-draft/aws-notes/blob/main/guides/credentials/docs/signing/05-verification.md) also say where the evidence is weaker. SigV4a key derivation has no AWS test vector, only pseudocode, so it is checked against a second implementation of that pseudocode. That rules out typos, not a shared misreading.
 
 ```text
 $ npx vitest run
@@ -72,8 +72,8 @@ The Errors chapter matches the message you paste against known STS failures, in 
 
 ## Keeping it current
 
-STS changes quietly. Every fact on the site is pinned to a date (the last full check was 2026-11-11), and the research behind each number, with sources, is in [`docs/`](https://github.com/0-draft/aws-credentials/tree/main/docs). A monthly workflow opens an issue with the checklist to re-verify endpoint behavior, SDK defaults, Regions, quotas, condition keys and new launches. The last change it caught: since 2026-11-09, a `GetWebIdentityToken` JWT can be exchanged with `AssumeRoleWithWebIdentity` in another partition, so "credentials never cross partitions" had to go.
+STS changes quietly. Every fact on the site is pinned to a date (the last full check was 2026-11-11), and the research behind each number, with sources, is in [`docs/`](https://github.com/0-draft/aws-notes/tree/main/guides/credentials/docs). A weekly workflow opens an issue listing what AWS announced or changed in its docs since the last review, plus a checklist to go through by hand. The last change it caught: since 2026-11-09, a `GetWebIdentityToken` JWT can be exchanged with `AssumeRoleWithWebIdentity` in another partition, so "credentials never cross partitions" had to go.
 
 Not affiliated with AWS. Every key, token and account ID on the site is fake or one of AWS's published example values.
 
-Source and issues: <https://github.com/0-draft/aws-credentials>
+Source and issues: <https://github.com/0-draft/aws-notes/tree/main/guides/credentials>
