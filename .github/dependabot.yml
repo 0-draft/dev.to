@@ -15,6 +15,9 @@ updates:
     directory: "/scripts"
     schedule:
       interval: "weekly"
+    # These run with the dev.to API key, so give a bad release time to be pulled.
+    cooldown:
+      default-days: 7
     groups:
       # Patch updates merge by themselves, so they get their own pull request.
       patch:

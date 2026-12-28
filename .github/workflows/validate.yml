@@ -32,7 +32,7 @@ jobs:
         with:
           python-version: '3.x'
           cache: 'pip'
-          cache-dependency-path: scripts/requirements.txt
+          cache-dependency-path: scripts/requirements*.txt
 
       - name: Install dependencies
         run: pip install -r scripts/requirements.txt
@@ -107,8 +107,11 @@ jobs:
       - name: Scripts still work
         run: |
           python scripts/validate_articles.py --all > /dev/null
+          python scripts/publish_scheduler.py --dry-run
           pip install -r scripts/requirements-images.txt
-          python scripts/gen_cover_image.py --help > /dev/null
+          cover="$RUNNER_TEMP/cover.png"
+          python scripts/gen_cover_image.py articles/assets/IssueHub/example.png "$cover"
+          test -s "$cover"
 
       - name: Repo-wide report
         if: always()
