@@ -2,11 +2,11 @@
 
 # Article index
 
-162 article(s) in this repository, 152 published to [dev.to/kanywst](https://dev.to/kanywst), across 26 series.
+166 article(s) in this repository, 154 published to [dev.to/kanywst](https://dev.to/kanywst), across 26 series.
 
 ## Series
 
-### ShowDev (54)
+### ShowDev (58)
 
 | Article | Tags | Published | Engagement | Source |
 | --- | --- | --- | --- | --- |
@@ -19,6 +19,7 @@
 | [aws-credentials: STS and SigV4 as a Site You Can Click Through](https://dev.to/kanywst/aws-credentials-sts-and-sigv4-as-a-site-you-can-click-through-5e20) | `showdev`, `aws`, `security`, `iam` | 2026-11-14 | 0👍 | [src](./articles/aws-credentials.md) |
 | [A Blackjack Table That Lives in a README, Dealt by GitHub Actions](https://dev.to/kanywst/a-blackjack-table-that-lives-in-a-readme-dealt-by-github-actions-5g63) | `showdev`, `python`, `githubactions`, `gamedev` | 2026-11-15 | 0👍 | [src](./articles/blackjack-readme-table.md) |
 | [brtc (Brute-force Cost): A CLI Tool to Convert Password Strength into "Time to Crack and a Real USD Invoice"](https://dev.to/kanywst/brtc-a-cli-tool-to-convert-password-strength-into-time-to-crack-and-a-real-usd-invoice-24k9) | `security`, `go`, `cli`, `showdev` | 2026-03-08 | 1👍 | [src](./articles/brtc-password-cracking-cost.md) |
+| How True Are Business Laws? 79 of Them, Graded Against the Evidence | `showdev`, `business`, `psychology`, `opensource` | draft |  | [src](./articles/business-laws-how-true.md) |
 | [ccretro: A Monthly Claude Code Retro That Checks Last Month's Suggestions](https://dev.to/kanywst/ccretro-a-monthly-claude-code-retro-that-checks-last-months-suggestions-27gd) | `showdev`, `ai`, `claude`, `productivity` | 2026-11-14 | 0👍 | [src](./articles/ccretro.md) |
 | [I built chainscope: reading supply chain attacks across 6 surfaces, one slide at a time](https://dev.to/kanywst/i-built-chainscope-reading-supply-chain-attacks-across-6-surfaces-one-slide-at-a-time-28mc) | `security`, `supplychain`, `showdev` | 2026-04-29 | 0👍 | [src](./articles/chainscope-supply-chain-six-surfaces.md) |
 | [Disk Viewers Show Sizes. I Wanted One That Says Who Put the Bytes There.](https://dev.to/kanywst/disk-viewers-show-sizes-i-wanted-one-that-says-who-put-the-bytes-there-318h) | `showdev`, `go`, `macos`, `cli` | 2026-11-14 | 0👍 · 1💬 | [src](./articles/chonk.md) |
@@ -42,9 +43,11 @@
 | [IssueHub: Helping Beginners Find Their First OSS Contribution Opportunities](https://dev.to/kanywst/issuehub-helping-beginners-find-their-first-oss-contribution-opportunities-2g7k) | `showdev`, `oss`, `nextjs`, `typescript` | 2026-01-18 | 2👍 | [src](./articles/issuehub.md) |
 | [Secret Scanners Look for Credentials. I Wanted One That Looks for Me.](https://dev.to/kanywst/secret-scanners-look-for-credentials-i-wanted-one-that-looks-for-me-5adj) | `showdev`, `git`, `privacy`, `security` | 2026-11-04 | 0👍 | [src](./articles/kwangmyong.md) |
 | [Giving an AI agent GitHub and AWS access without giving it a key](https://dev.to/kanywst/giving-an-ai-agent-github-and-aws-access-without-giving-it-a-key-2770) | `security`, `ai`, `github`, `aws` | 2026-12-05 | 0👍 | [src](./articles/laissez-agent-credentials.md) |
+| [Where 267 Japanese Founders Worked Before](https://dev.to/kanywst/where-267-japanese-founders-worked-before-9e9) | `showdev`, `startup`, `dataset`, `astro` | 2026-12-23 | 0👍 | [src](./articles/mafia-jp-founder-networks.md) |
 | [I Already Had a VHS Tape for Every README GIF. matinee Turns It Into a Narrated Video.](https://dev.to/kanywst/i-already-had-a-vhs-tape-for-every-readme-gif-matinee-turns-it-into-a-narrated-video-2k06) | `showdev`, `cli`, `terminal`, `video` | 2026-11-14 | 1👍 · 1💬 | [src](./articles/matinee.md) |
 | [mcp-opa-authz: Authorization Answers for Coding Agents, from the Policy Instead of a Guess](https://dev.to/kanywst/mcp-opa-authz-authorization-answers-for-coding-agents-from-the-policy-instead-of-a-guess-318l) | `showdev`, `mcp`, `opa`, `authorization` | 2026-11-14 | 1👍 · 1💬 | [src](./articles/mcp-opa-authz.md) |
 | [Keycloak 26.8.2 fetches Client ID Metadata Documents from private addresses](https://dev.to/kanywst/keycloak-2682-fetches-client-id-metadata-documents-from-private-addresses-5f5p) | `security`, `oauth`, `mcp`, `keycloak` | 2026-12-05 | 0👍 · 1💬 | [src](./articles/mustbreak-keycloak-cimd.md) |
+| No Junior Panic: A Page to Send When a Junior Outshines You | `showdev`, `career`, `webdev`, `mentalhealth` | draft |  | [src](./articles/nojuniorpanic.md) |
 | [I Put Up a php2shell Page Before PHP's Fix Landed. There Is No Exploit on It.](https://dev.to/kanywst/i-put-up-a-php2shell-page-before-phps-fix-landed-there-is-no-exploit-on-it-11bn) | `showdev`, `php`, `security`, `webdev` | 2026-11-14 | 0👍 | [src](./articles/php2shell-anatomy.md) |
 | [prpr, a Terminal List of Every Open GitHub Pull Request I Can See](https://dev.to/kanywst/prpr-a-terminal-list-of-every-open-github-pull-request-i-can-see-3a2g) | `showdev`, `github`, `go`, `tui` | 2026-11-14 | 0👍 | [src](./articles/prpr.md) |
 | [Rapg: TUI-based Secret Manager](https://dev.to/kanywst/rapg-tui-based-secret-manager-4d7p) | `showdev`, `cli`, `go`, `security` | 2026-01-20 | 2👍 | [src](./articles/rapg-secure-tui-secret-manager.md) |
@@ -52,6 +55,7 @@
 | [saysno: Finding Out Why AWS or Entra Refused Your GitHub Actions OIDC Token](https://dev.to/kanywst/saysno-finding-out-why-aws-or-entra-refused-your-github-actions-oidc-token-3mhp) | `showdev`, `aws`, `githubactions`, `security` | 2026-12-05 | 0👍 | [src](./articles/saysno-why-the-cloud-said-no.md) |
 | [Let's Play Shogi: I Turned My GitHub Profile README Into a Playable Board](https://dev.to/kanywst/lets-play-shogi-i-turned-my-github-profile-readme-into-a-playable-board-333c) | `showdev`, `github`, `python`, `automation` | 2026-08-13 | 0👍 | [src](./articles/shogi-on-github-profile.md) |
 | [Stardust: The dashboard that transforms GitHub trends from "search" to "monitoring"](https://dev.to/kanywst/stardust-the-dashboard-that-transforms-github-trends-from-search-to-monitoring-5732) | `showdev`, `react`, `typescript`, `github` | 2026-02-01 | 1👍 | [src](./articles/stardust-deep-dive.md) |
+| [I Looked Up Where Six Web Design Rules Come From](https://dev.to/kanywst/i-looked-up-where-six-web-design-rules-come-from-19p2) | `showdev`, `webdev`, `design`, `ai` | 2026-12-25 | 1👍 · 1💬 | [src](./articles/sutnar-web-design-rules.md) |
 | [The Birth of Websites: A Visual Journey through IT History](https://dev.to/kanywst/the-birth-of-websites-a-visual-journey-through-it-history-444f) | `showdev`, `vue`, `webdev`, `history` | 2026-01-09 | 0👍 | [src](./articles/the-birth-of-websites.md) |
 | [trust-me-bro: Reading an Agent Skill Before It Reads Your .env](https://dev.to/kanywst/trust-me-bro-reading-an-agent-skill-before-it-reads-your-env-329d) | `showdev`, `security`, `ai`, `mcp` | 2026-11-14 | 0👍 · 1💬 | [src](./articles/trust-me-bro.md) |
 | [Velo: A Cross-Platform Network Speed Monitor Built with Go & Wails](https://dev.to/kanywst/velo-a-cross-platform-network-speed-monitor-built-with-go-wails-3g3p) | `showdev`, `wails`, `golang`, `vue` | 2026-01-10 | 0👍 | [src](./articles/velo.md) |
