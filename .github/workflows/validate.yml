@@ -103,6 +103,13 @@ jobs:
           mapfile -d '' -t files < "${RUNNER_TEMP}/changed.nul"
           python scripts/check_links.py "${files[@]}"
 
+      # A dependency update changes no article, so run the scripts on all of them.
+      - name: Scripts still work
+        run: |
+          python scripts/validate_articles.py --all > /dev/null
+          pip install -r scripts/requirements-images.txt
+          python scripts/gen_cover_image.py --help > /dev/null
+
       - name: Repo-wide report
         if: always()
         run: |
