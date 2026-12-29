@@ -30,4 +30,4 @@ The hourly `schedule.yml` job sets `published: true` once an article's `date:` h
 | markdownlint | `scripts/lint_ratchet.py` | a change that *adds* markdownlint errors relative to the base revision |
 | Links | `scripts/check_links.py` | a dead `dev.to/kanywst/...` cross-link or a dead asset URL in this repo |
 
-`audit.yml` runs weekly and reports rather than blocks: full-corpus validation, third-party link rot, a `dev push --dry-run` drift check against dev.to, and a refresh of `INDEX.md` and the stats block above.
+`audit.yml` runs weekly and reports rather than blocks: full-corpus validation, third-party link rot, a `dev push --dry-run` drift check against dev.to, and a refresh of `INDEX.md` and the stats block in `README.md`.
