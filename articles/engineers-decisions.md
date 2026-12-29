@@ -13,7 +13,7 @@ id: 5406310
 date: '2026-12-29T15:19:44Z'
 ---
 
-I looked up 20 engineers and researchers by one decision each: what they chose, and what it cost.
+I made a site about 20 engineers and researchers: one thing each of them decided, and what they gave up for it.
 
 - Site: <https://kanywst.github.io/engineers/> (Japanese: <https://kanywst.github.io/engineers/ja/>)
 - Source: <https://github.com/kanywst/engineers>
@@ -29,12 +29,10 @@ I looked up 20 engineers and researchers by one decision each: what they chose, 
 | [Ken Thompson](https://kanywst.github.io/engineers/people/thompson/) | Let the kernel make as few decisions as possible | Peak efficiency and precise error reports |
 | [Linus Torvalds](https://kanywst.github.io/engineers/people/torvalds/) | Ship a monolithic kernel that works now | The cleaner microkernel design |
 
-Each page has a drawing. Black is the decision, red is the cost.
-
 ![Margaret Hamilton's card: jobs before and after a restart, with the dropped ones in red](./assets/engineers-decisions/hamilton.jpg?v=90c5e670)
 
-Hamilton's daughter crashed an Apollo simulation by selecting the pre-launch program in mid-flight. The guard Hamilton asked for was turned down because astronauts were too well trained to do that. Then [it happened on Apollo 8](https://wehackthemoon.com/people/margaret-hamilton-her-daughters-simulation).
+Hamilton's daughter crashed an Apollo simulation by picking the pre-launch program in mid-flight. Hamilton was told an astronaut never would. [One did, on Apollo 8](https://wehackthemoon.com/people/margaret-hamilton-her-daughters-simulation).
 
-Every page links its sources. If you have one that contradicts a page, [open an issue](https://github.com/kanywst/engineers/issues/new).
+If I got something wrong, [open an issue](https://github.com/kanywst/engineers/issues/new).
 
 Photos: von Neumann by Los Alamos National Laboratory. [Hamilton](https://commons.wikimedia.org/wiki/File:Margaret_Hamilton_1995.jpg) by Daphne Weld Nichols, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0).
