@@ -8,7 +8,9 @@ tags:
   - history
   - astro
 series: ShowDev
-cover_image: 'https://raw.githubusercontent.com/0-draft/dev.to/refs/heads/main/articles/assets/engineers-decisions/cover.png'
+cover_image: 'https://raw.githubusercontent.com/0-draft/dev.to/refs/heads/main/articles/assets/engineers-decisions/cover.png?v=6a4b59ed'
+id: 5406310
+date: '2026-12-29T15:19:44Z'
 ---
 
 I looked up 20 engineers and researchers by one decision each: what they chose, and what it cost.
@@ -16,7 +18,7 @@ I looked up 20 engineers and researchers by one decision each: what they chose, 
 - Site: <https://kanywst.github.io/engineers/> (Japanese: <https://kanywst.github.io/engineers/ja/>)
 - Source: <https://github.com/kanywst/engineers>
 
-![The list of names, with von Neumann's decision drawn in black and its cost in red](./assets/engineers-decisions/home.jpg)
+![The list of names, with von Neumann's decision drawn in black and its cost in red](./assets/engineers-decisions/home.jpg?v=f589122b)
 
 | Who | Decided | Gave up |
 | --- | --- | --- |
@@ -29,7 +31,7 @@ I looked up 20 engineers and researchers by one decision each: what they chose, 
 
 Each page has a drawing. Black is the decision, red is the cost.
 
-![Margaret Hamilton's card: jobs before and after a restart, with the dropped ones in red](./assets/engineers-decisions/hamilton.jpg)
+![Margaret Hamilton's card: jobs before and after a restart, with the dropped ones in red](./assets/engineers-decisions/hamilton.jpg?v=90c5e670)
 
 Hamilton's daughter crashed an Apollo simulation by selecting the pre-launch program in mid-flight. The guard Hamilton asked for was turned down because astronauts were too well trained to do that. Then [it happened on Apollo 8](https://wehackthemoon.com/people/margaret-hamilton-her-daughters-simulation).
 
