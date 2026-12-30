@@ -8,6 +8,8 @@ tags:
   - security
   - go
 series: ShowDev
+id: 5415930
+date: '2026-12-30T14:35:27Z'
 ---
 
 This ValidatingAdmissionPolicy rule refuses images from `bad.example`:
