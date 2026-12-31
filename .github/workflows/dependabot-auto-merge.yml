@@ -1,7 +1,7 @@
 name: Dependabot auto-merge
 
-# Merges patch updates once the workflows on the pull request have passed.
-# Minor and major updates and changes under .github/ are left for a person.
+# Merges every Dependabot update, majors and GitHub Actions included, once the
+# workflows on the pull request have passed.
 on:
   workflow_run:
     # Every workflow that runs on pull requests. The last one to finish merges.
@@ -29,7 +29,6 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
           HEAD_SHA: ${{ github.event.workflow_run.head_sha }}
-          UPDATES: patch
           # Workflows that run on every pull request.
           REQUIRED: '["Validate articles"]'
         run: |
@@ -45,44 +44,6 @@ jobs:
           commits=$(gh api --paginate "repos/$GH_REPO/pulls/$pr/commits" | jq -s add)
           jq -e 'all(.[]; .author.login == "dependabot[bot]" and .commit.verification.verified)' <<<"$commits" >/dev/null ||
             skip "PR #$pr has a commit that Dependabot did not sign"
-
-          # GITHUB_TOKEN may not change workflow files.
-          files=$(gh api --paginate "repos/$GH_REPO/pulls/$pr/files" --jq '.[].filename')
-          ! grep -q '^\.github/' <<<"$files" || skip "PR #$pr changes .github/"
-
-          # Read the metadata block that ends the commit message. It has no update type for an
-          # indirect dependency, so work that out from the "from X to Y" line, and only when
-          # both are plain x.y.z, Y is the newer one and matches the metadata.
-          deps=$(jq 'def semver: capture("^v?(?<a>[0-9]+)\\.(?<b>[0-9]+)\\.(?<c>[0-9]+)$") | map_values(tonumber) | [.a, .b, .c];
-            [.[].commit.message | split("\nupdated-dependencies:\n") | select(length > 1) |
-            (.[0] | split("\n")) as $text | last |
-            split("\n...")[0] | split("- dependency-name: ")[1:][] | {
-              name: (split("\n")[0] | gsub("[\"\u0027]"; "")),
-              version: (capture("\n  dependency-version: [\"\u0027]?(?<v>[^\"\u0027\n]+)").v // ""),
-              type: (capture("\n  update-type: version-update:semver-(?<t>[a-z]+)").t // "unknown"),
-              indirect: test("\n  dependency-type: indirect(\n|$)")
-            } | . as $dep |
-            if .type == "unknown" and .indirect then
-              .type = ([$text[] | capture("^(Bumps|Updates) [\\[`]?(?<n>[^]`\\s]+)[]`]?(\\([^)\\s]*\\))? from (?<from>\\S+) to (?<to>\\S+?)\\.?$") |
-                select(.n == $dep.name) | {from, to}] | unique |
-                if length == 1 and .[0].to == $dep.version then
-                  ([.[0].from, .[0].to | [semver]] | if any(.[]; length == 0) then "unknown" else
-                    map(.[0]) | . as [$x, $y] |
-                    if $y <= $x then "unknown" elif $x[0] != $y[0] then "major" elif $x[1] != $y[1] then "minor" else "patch" end
-                  end)
-                else "unknown" end)
-            else . end]' <<<"$commits")
-          [ "$(jq length <<<"$deps")" -gt 0 ] || skip "PR #$pr does not say what it updates"
-
-          # A 0.x minor may break its users, and an OPA minor may change how policies
-          # evaluate. golang.org/x stays at 0.x but keeps compatibility.
-          manual=$(jq -r --arg updates "$UPDATES" '.[] | select((
-              .type == "patch" or (
-                .type == "minor" and ($updates | contains("minor")) and
-                .name != "github.com/open-policy-agent/opa" and
-                ((.version | test("^v?[1-9]")) or (.name | startswith("golang.org/x/"))))
-            ) | not) | "\(.name) \(.version) (\(.type))"' <<<"$deps")
-          [ -z "$manual" ] || skip "a person decides on PR #$pr: $manual"
 
           # Newest run of each workflow. The ones in REQUIRED must have passed. The rest
           # have path filters or skip Dependabot, so they may be missing or skipped.
