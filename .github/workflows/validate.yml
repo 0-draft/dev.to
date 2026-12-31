@@ -5,7 +5,8 @@ on:
     paths:
       - 'articles/**/*.md'
       - 'scripts/**'
-      - '.github/workflows/validate.yml'
+      # All of them, because the Dependabot auto-merge waits for this check.
+      - '.github/workflows/**'
   push:
     branches:
       - main
