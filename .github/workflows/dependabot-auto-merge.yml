@@ -61,4 +61,7 @@ jobs:
           sleep 30
           check_runs
 
-          gh pr merge "$pr" --squash --match-head-commit "$HEAD_SHA"
+          if ! gh pr merge "$pr" --squash --match-head-commit "$HEAD_SHA"; then
+            # Another run may have merged it already.
+            [ "$(gh pr view "$pr" --json state --jq .state)" = MERGED ]
+          fi
